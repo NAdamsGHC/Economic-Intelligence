@@ -1,8 +1,8 @@
 {
  "site": "https://nadamsghc.github.io/Economic-Intelligence",
- "updated": "24 November 2026",
+ "updated": "30 November 2026",
  "schedule": {
-  "updated": "9 November 2026",
+  "updated": "30 November 2026",
   "months": [
    {
     "id": "2026-07",
@@ -164,15 +164,19 @@
       },
       {
        "label": "Mon 23",
-       "status": "next"
+       "status": "released",
+       "href": "briefs/whats-new-2026-11-23.html"
       },
       {
-       "label": "Mon 30"
+       "label": "Mon 30",
+       "status": "released",
+       "href": "briefs/whats-new-2026-11-30.html"
       }
      ],
      "2026-12": [
       {
-       "label": "Wed 9"
+       "label": "Wed 9",
+       "status": "next"
       },
       {
        "label": "then every Mon"
@@ -702,6 +706,43 @@
     "social value",
     "departmental log",
     "rag"
+   ]
+  },
+  {
+   "id": "whats-new-2026-11-30",
+   "title": "What's New, 30 November 2026",
+   "path": "briefs/whats-new-2026-11-30.html",
+   "topic": "What's New",
+   "description": "The weekly edition covering 23 to 30 November, eight days. The local government finance policy statement gives NEMSA a 20% share of business rates growth from April 2027 and keeps council funding on last year's path, with allocations in December. Gateshead's GVA per hour for 2024 is £35.91, about a quarter below the UK, on ONS's new hours basis. Councils pay the £100 Household Energy Payment from 4 January, reaching approximately 96% of Gateshead homes. The Jobs Guarantee is live in the North East, and the Timms Review recommends replacing Personal Independence Payment. Also rental auction funding moved to the week of 14 December, NEMSA's draft budget consultation to 8 January, public control of utilities, the European Partnership Bill, housing supply, household costs and new ONS data. No deadline before the next edition on 9 December. The complete departmental log carries 307 rows, folded away rather than cut.",
+   "sources": "MHCLG, Local government finance policy statement 2027 to 2028, 26 November 2026; ONS, Regional and subregional labour productivity 2024, NEET November 2026, Household Costs Indices July to September 2026, labour market transformation update and other releases, 23 to 27 November 2026; HM Treasury and MHCLG, Household Energy Payment 2027 guidance, 24 November 2026; MHCLG, Council Taxbase 2026; DWP, Jobs Guarantee, Youth Jobs Grant and the Timms Review final report; MHCLG, High Street Rental Auctions and Housing supply 2025 to 2026; NEMSA news pages; Cabinet Office, CBI speech and European Partnership Bill; Bank of England Financial Stability Report; UK Parliament Bills API; gov.uk departmental feeds for BIST, DWP, MHCLG and DfE, HM Treasury, the Cabinet Office, No.10 and the watched advisory bodies. All figures quoted as published, pulled 30 November 2026.",
+   "series": "whats-new",
+   "date": "2026-11-30",
+   "keywords": [
+    "whats new",
+    "weekly",
+    "round-up",
+    "releases",
+    "local government finance",
+    "business rates retention",
+    "fiscal devolution",
+    "nemsa",
+    "productivity",
+    "gva per hour",
+    "household energy payment",
+    "council tax",
+    "jobs guarantee",
+    "youth jobs grant",
+    "neet",
+    "timms review",
+    "pip",
+    "high street rental auctions",
+    "nemsa budget",
+    "utilities",
+    "european partnership bill",
+    "housing supply",
+    "household costs",
+    "labour force survey",
+    "bills"
    ]
   },
   {
@@ -1736,5 +1777,6 @@
    ],
    "featured": false
   }
- ]
+ ],
+ "updated_at": "2026-11-30T12:00:00+00:00"
 }
