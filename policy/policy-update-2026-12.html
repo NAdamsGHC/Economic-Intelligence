@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<title>Policy update, December 2026 &middot; Gateshead Economic Intelligence</title>
+<style>
+/* Gateshead Economic Intelligence policy update, document skin.
+   Corporate tokens (PT Sans, #045a90, #252525 masthead, square corners) on a
+   PDF-viewer canvas, grey surround, white sheet, print-clean. Self-contained. */
+:root{
+  --gc-masthead:#252525; --gc-blue:#045a90; --gc-blue-dark:#0F3B5B; --gc-blue-light:#0772b4;
+  --gc-ink:#111; --gc-text:#333; --gc-panel:#f5f5f5; --gc-line:#e5e5e5; --gc-line-2:#ccc;
+  --gc-red:#d50000; --gc-canvas:#525659;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'PT Sans',Helvetica,Arial,sans-serif;background:var(--gc-canvas);color:var(--gc-text);line-height:1.6;}
+a{color:var(--gc-blue);}
+a:hover{color:var(--gc-blue-dark);}
+:focus-visible{outline:2px solid var(--gc-blue);outline-offset:2px;}
+
+.canvas{padding:28px 16px 56px;}
+.sheet{
+  max-width:880px;margin:0 auto;background:#fff;border-radius:0;
+  box-shadow:0 1px 3px rgba(0,0,0,.35),0 12px 40px rgba(0,0,0,.30);
+  padding:58px 68px 46px;
+}
+@media(max-width:720px){.sheet{padding:34px 22px 30px;}.canvas{padding:14px 6px 40px;}}
+
+.kicker{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--gc-blue);}
+h1{font-size:31px;color:var(--gc-blue);line-height:1.15;margin:6px 0 10px;}
+.docmeta{font-size:13px;color:#5d6b7a;border-bottom:2px solid var(--gc-blue);padding-bottom:14px;margin-bottom:18px;}
+.docmeta b{color:var(--gc-ink);}
+.lede{font-size:14.5px;color:var(--gc-text);margin-bottom:8px;}
+
+h2{font-size:20px;color:var(--gc-blue);margin:34px 0 10px;line-height:1.25;scroll-margin-top:70px;}
+h3{font-size:15.5px;color:var(--gc-ink);margin:20px 0 6px;}
+p{font-size:15px;margin:0 0 12px;}
+strong{color:var(--gc-ink);}
+ul,ol{margin:0 0 12px 22px;font-size:15px;}
+li{margin-bottom:6px;}
+.small{font-size:12.5px;color:#5d6b7a;}
+
+/* Executive summary. 1.5 spacing, bold lead phrases link to sections */
+.execsum li{line-height:1.75;margin-bottom:10px;}
+.execsum a.lead{font-weight:700;text-decoration:underline;}
+
+/* Colour convention. Red marks an item with an action AND a deadline, nothing else. */
+.deadline,a.deadline{color:var(--gc-red);font-weight:700;}
+.key{border:1px solid #f3b7b7;border-left:5px solid var(--gc-red);background:#fdf3f3;
+  padding:12px 16px;margin:14px 0 18px;font-size:14px;color:#4a2424;}
+.key b,.key strong{color:var(--gc-red);}
+
+/* Neutral caveat / note panel */
+.note{background:var(--gc-panel);border:1px solid var(--gc-line);border-left:5px solid var(--gc-blue);
+  padding:12px 16px;margin:14px 0 18px;font-size:14px;}
+.note b{color:var(--gc-ink);}
+
+/* Implications block */
+.lens{background:var(--gc-panel);border:1px solid var(--gc-line);padding:16px 18px;margin:16px 0 20px;}
+.lens h4{font-size:13px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--gc-blue);margin:0 0 8px;}
+.lens ul{margin-bottom:0;}
+.lens li{font-size:14px;}
+
+/* Objective tags */
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.4px;border:1px solid var(--gc-line-2);
+  color:var(--gc-blue-dark);background:#fff;padding:1px 7px;margin-left:4px;vertical-align:middle;white-space:nowrap;}
+
+table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:14px;}
+th{background:var(--gc-panel);color:var(--gc-ink);text-align:left;font-size:12.5px;text-transform:uppercase;letter-spacing:.5px;}
+th,td{border:1px solid var(--gc-line);padding:8px 12px;vertical-align:top;}
+td.num{text-align:right;}
+caption{caption-side:bottom;font-size:12px;color:#5d6b7a;text-align:left;padding-top:6px;}
+
+.docfoot{border-top:2px solid var(--gc-blue);margin-top:34px;padding-top:14px;font-size:12.5px;color:#5d6b7a;}
+.sources li{font-size:13.5px;margin-bottom:4px;}
+
+@media print{
+  body{background:#fff;}
+  .canvas{padding:0;}
+  .sheet{box-shadow:none;max-width:none;padding:0;}
+  a{color:var(--gc-blue);text-decoration:none;}
+  h2{page-break-after:avoid;}
+  table,.lens,.note,.key{page-break-inside:avoid;}
+}
+
+/* Recurring update format (from October 2026). Dashboard, RAG markers, actions box, three-part items, folded tables */
+.dash{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0 8px;}
+.dash th,.dash td{border:1px solid var(--gc-line);padding:8px 10px;text-align:left;vertical-align:top;}
+.dash th{background:var(--gc-panel);color:var(--gc-blue-dark);font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;}
+.dash th:nth-child(1){width:92px;}
+.dash th:nth-child(2){width:24%;}
+.dash th:nth-child(4){width:27%;}
+.dash td:nth-child(2) a{font-weight:700;color:var(--gc-blue);text-decoration:none;border-bottom:1px solid var(--gc-blue);}
+.dash tr:hover td{background:#fafcfd;}
+.rag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:2px 7px;border:1px solid;white-space:nowrap;}
+.rag.r{background:#fdeaea;border-color:#c62828;color:#8c1c1c;}
+.rag.a{background:#fdf3e2;border-color:#c9862a;color:#7a5313;}
+.rag.g{background:#eaf3ea;border-color:#266427;color:#1d4d1e;}
+.actions{border:1px solid var(--gc-line);border-top:4px solid #c62828;background:var(--gc-panel);padding:14px 18px 6px;margin:18px 0 6px;}
+.actions h3{font-size:14px;color:var(--gc-blue-dark);margin:0 0 8px;text-transform:uppercase;letter-spacing:.5px;}
+.actions ol{margin:0 0 10px 18px;font-size:14px;}
+.actions li{margin-bottom:7px;}
+.actions .by{font-weight:700;color:#8c1c1c;}
+.actions p.carry{font-size:12.5px;color:#5d6b7a;margin:0 0 10px;border-top:1px solid var(--gc-line);padding-top:8px;}
+.item{border:1px solid var(--gc-line);border-left:4px solid var(--gc-blue);padding:13px 17px;margin:0 0 14px;scroll-margin-top:20px;}
+.item.r{border-left-color:#c62828;}.item.a{border-left-color:#c9862a;}.item.g{border-left-color:#266427;}
+.item .when{font-size:11px;font-weight:700;color:#5d6b7a;text-transform:uppercase;letter-spacing:.5px;margin:0;}
+.item h3{font-size:16px;color:var(--gc-ink);margin:3px 0 8px;}
+.item h3 .rag{vertical-align:middle;margin-right:7px;}
+.item dl{margin:0;}
+.item dt{font-weight:700;color:var(--gc-blue-dark);font-size:12px;text-transform:uppercase;letter-spacing:.4px;margin-top:10px;}
+.item dt:first-child{margin-top:0;}
+.item dd{margin:3px 0 0;}
+.item dd p{font-size:14.5px;margin-bottom:8px;}
+.item dd ul li{font-size:14px;}
+.fold{border:1px solid var(--gc-line);margin:12px 0 16px;}
+.fold > summary{cursor:pointer;padding:11px 15px;background:var(--gc-panel);font-weight:700;color:var(--gc-blue-dark);font-size:14px;list-style:none;}
+.fold > summary::-webkit-details-marker{display:none;}
+.fold > summary::before{content:"B8";display:inline-block;margin-right:9px;color:var(--gc-blue);}
+.fold[open] > summary::before{content:"BE";}
+.fold .foldbody{padding:12px 15px 4px;}
+@media(max-width:640px){
+  .dash,.dash thead,.dash tbody,.dash th,.dash td,.dash tr{display:block;}
+  .dash thead{display:none;}
+  .dash tr{border:1px solid var(--gc-line);margin-bottom:10px;}
+  .dash td{border:0;border-bottom:1px solid var(--gc-line);}
+  .dash td:last-child{border-bottom:0;}
+  table{display:block;overflow-x:auto;}
+}
+@media print{.fold{border:0}.fold > summary{display:none}.fold .foldbody{padding:0}}
+</style>
+</head>
+<body>
+
+<!-- Gateshead · Economic Intelligence brand bar (self-contained; portable) -->
+<style>
+.gcbar{font-family:'PT Sans',Helvetica,Arial,sans-serif;background:#252525;color:#fff;
+  display:flex;align-items:center;gap:12px;padding:10px 20px;flex-wrap:wrap;
+  border-bottom:3px solid #045a90;position:relative;z-index:2000;}
+.gcbar *{box-sizing:border-box;}
+.gcbar a.gcbar-logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;}
+.gcbar .gcbar-mark{width:32px;height:32px;background:#045a90;display:flex;align-items:center;
+  justify-content:center;font-weight:700;font-size:16px;color:#fff;}
+.gcbar .gcbar-word{font-size:16px;font-weight:700;line-height:1.05;letter-spacing:.2px;}
+.gcbar .gcbar-word small{display:block;font-size:11px;font-weight:400;color:#cfd6dc;}
+.gcbar .gcbar-spacer{flex:1 1 auto;}
+.gcbar button{font-family:inherit;cursor:pointer;border-radius:0;line-height:1;}
+.gcbar .gcbar-copy{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+  border:1px solid #6a7784;background:transparent;color:#cfd6dc;}
+.gcbar .gcbar-copy svg{width:15px;height:15px;}
+.gcbar .gcbar-copy:hover{border-color:#0772b4;color:#8fd0f5;}
+.gcbar .gcbar-copy.gcbar-copied{border-color:#4caf50;color:#a5d6a7;}
+.gcbar .gcbar-home{color:#cfd6dc;text-decoration:none;font-size:12px;}
+.gcbar .gcbar-home:hover{color:#fff;text-decoration:underline;}
+.gcbar-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(10px);
+  background:#252525;color:#fff;padding:10px 16px;font-size:13px;font-family:'PT Sans',Helvetica,Arial,sans-serif;
+  opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:3000;}
+.gcbar-toast.gcbar-show{opacity:1;transform:translateX(-50%) translateY(0);}
+@media print{.gcbar,.gcbar-toast{display:none !important;}}
+</style>
+<div class="gcbar" data-id="policy-2026-12">
+  <a class="gcbar-logo" href="../index.html" title="Back to the Economic Intelligence landing page">
+    <span class="gcbar-mark">G</span>
+    <span class="gcbar-word">Gateshead<small>Economic Intelligence</small></span>
+  </a>
+  <span class="gcbar-spacer"></span>
+  <a class="gcbar-home" href="../index.html">&lsaquo; All dashboards</a>
+  <button class="gcbar-copy" type="button" aria-label="Copy direct link to this document" title="Copy direct link to this document">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+  </button>
+<!-- gc-menu --><span class="gc-beta" title="This site is in beta. Products and layout may change, and errors are logged in the Performance Log">Beta</span><details class="gc-menu">
+<summary aria-label="Open the site menu"><span class="gc-menu-bars" aria-hidden="true"></span>Menu</summary>
+<nav class="gc-menu-panel" aria-label="Site menu">
+<p class="gc-menu-head">Our Work</p>
+<a href="../transparency/production-calendar.html">Production Calendar</a>
+<p class="gc-menu-head gc-menu-sep">Transparency</p>
+<a href="../transparency/index.html">Transparency Statement</a>
+<a href="../transparency/runbook.html">Regular Reports Runbook</a>
+<a href="../transparency/performance-log.html">Performance Log</a>
+<a href="../transparency/library-evals.html">Document Library Evaluation</a>
+<a href="https://github.com/NAdamsGHC/Economic-Intelligence/blob/main/ANALYTICAL-ASSURANCE.md">Analytical Assurance Note</a>
+<p class="gc-menu-head gc-menu-sep">Best Practice</p>
+<a href="../transparency/best-practice.html">General Best Practice</a>
+<a href="../transparency/best-practice-councils.html">Best Practice in Local Authorities</a>
+</nav>
+</details>
+<style>
+.gc-menu{position:relative;margin-left:12px;font-family:'PT Sans',Helvetica,Arial,sans-serif;line-height:1.3;}
+.gc-menu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:9px;height:30px;padding:0 12px;
+  border:1px solid #6a7784;color:#fff;font-size:13px;font-weight:700;letter-spacing:.3px;user-select:none;white-space:nowrap;}
+.gc-menu>summary::-webkit-details-marker{display:none;}
+.gc-menu>summary:hover,.gc-menu[open]>summary{border-color:#0772b4;color:#8fd0f5;}
+.gc-menu>summary:focus-visible{outline:2px solid #8fd0f5;outline-offset:2px;}
+.gc-menu-bars{display:inline-block;width:14px;height:2px;background:currentColor;box-shadow:0 -4px 0 currentColor,0 4px 0 currentColor;}
+.gc-menu-panel{position:absolute;right:0;top:calc(100% + 6px);z-index:1000;min-width:250px;background:#fff;
+  border:1px solid #ccc;border-top:3px solid #045a90;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:6px 0;}
+.gc-menu-head{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:#6a7784;padding:6px 14px 4px;margin:0;}
+.gc-menu-sep{border-top:1px solid #e1e5ea;margin-top:6px;padding-top:10px;}
+.gc-menu-panel a{display:block;padding:8px 14px;color:#045a90;text-decoration:none;font-size:14px;font-weight:400;}
+.gc-menu-panel a:hover,.gc-menu-panel a:focus{background:#f0f6fb;color:#0F3B5B;}
+.gc-beta{display:inline-flex;align-items:center;height:22px;padding:0 8px;margin-left:12px;border:1px solid #f2b84b;color:#f2b84b;
+  font-family:'PT Sans',Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;line-height:1;white-space:nowrap;cursor:default;}
+.gc-beta+.gc-menu{margin-left:10px;}
+@media(max-width:560px){.gc-menu{margin-left:auto;}.gc-beta{margin-left:auto;}.gc-beta+.gc-menu{margin-left:8px;}}
+</style>
+<script>document.addEventListener('click',function(e){document.querySelectorAll('details.gc-menu[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('details.gc-menu[open]').forEach(function(d){d.removeAttribute('open');});});</script>
+<script>/* external links open in a new tab */document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.hasAttribute('target')||a.hasAttribute('download'))return;if(!/^https?:$/.test(a.protocol)||a.host===location.host)return;a.target='_blank';a.rel=(a.rel?a.rel+' ':'')+'noopener noreferrer';},true);</script>
+<!-- /gc-menu -->
+</div>
+<script>
+(function(){
+  var bar=document.currentScript.previousElementSibling;
+  while(bar&&!bar.classList.contains('gcbar'))bar=bar.previousElementSibling;
+  if(!bar)return;
+  var toast;
+  function say(m){if(!toast){toast=document.createElement('div');toast.className='gcbar-toast';document.body.appendChild(toast);}
+    toast.textContent=m;toast.classList.add('gcbar-show');clearTimeout(say._t);say._t=setTimeout(function(){toast.classList.remove('gcbar-show');},1600);}
+  bar.querySelector('.gcbar-copy').addEventListener('click',function(){
+    var btn=this,url=location.origin+location.pathname;
+    var ok=function(){btn.classList.add('gcbar-copied');say('Link copied, opens this document directly');setTimeout(function(){btn.classList.remove('gcbar-copied');},1400);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,function(){leg(url);ok();});}else{leg(url);ok();}
+    function leg(t){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
+  });
+})();
+</script>
+
+<div class="canvas"><article class="sheet">
+<p class="kicker">Gateshead Economic Intelligence &middot; Policy Update</p>
+<h1>Policy update, December 2026</h1>
+<p class="docmeta"><b>Seventh edition</b> &middot; 9 December 2026 &middot; public, compiled from published official sources &middot; scan covers 12 November to 9 December 2026 &middot; replaces the 12 November 2026 edition (retained in policy/)</p>
+
+<p class="lede">New and changed government and regional policy affecting Gateshead&rsquo;s economy. Sourced from gov.uk, North East Mayoral Strategic Authority (NEMSA) and parliament publications. Each item is graded by what it asks of us, and flagged Local, Digital or Visitor where it touches a Policy Advisor&rsquo;s objectives. This edition runs six days late, so it covers the extra days too.</p>
+
+<p class="lede"><strong>The month in one line.</strong> The government answered the Milburn Review with locally led youth services from next year, the Jobs Guarantee went live in the North East, and industry Jobs Plans and a &pound;30 million Young Entrepreneurs Allowance were confirmed. Councils are waiting for the 2027-28 settlement, due in December. The North East must now prepare a spatial development strategy, the transparency code may be scrapped, and two funding windows that matter for business support and high streets fall in the week of 14 December.</p>
+
+<h2 id="dashboard">This Month at a Glance</h2>
+<table class="dash">
+<thead><tr><th>Priority</th><th>What</th><th>What changed?</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td><span class="rag r">Red</span></td><td><a href="#hsra">High Street Rental Auctions Fund</a></td><td>Opens the week of 14 December, moved from 7 December</td><td>Regeneration colleagues decide whether to apply early</td></tr>
+<tr><td><span class="rag r">Red</span></td><td><a href="#bics">Industrial electricity costs</a></td><td>Applications for the British Industrial Competitiveness Scheme now close on 14 December</td><td>Business support to remind manufacturers</td></tr>
+<tr><td><span class="rag r">Red</span></td><td><a href="#consultations">Urban core framework and NEMSA budget</a></td><td>Consultations close on 6 January (regeneration framework) and 8 January (NEMSA&rsquo;s draft budget)</td><td>Regeneration and finance colleagues lead. We could add the economic evidence</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#lgfs">Local government finance settlement</a></td><td>Allocations for 2027-28 due in December. NEMSA&rsquo;s 20% business rates share from April 2027</td><td>Read Gateshead&rsquo;s lines when published</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#sds">Spatial development strategy</a></td><td>The North East must prepare one, led by the mayor. Funding details by March</td><td>Planning colleagues</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#audit">Local audit and transparency code</a></td><td>Local Audit Office launched. Proposal to abolish the transparency code, closes 8 February</td><td>We could respond by 8 February</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#enterprise">Young entrepreneurs and small firms</a></td><td>&pound;30m allowance and &pound;5m mayoral pilots, with a North East enterprise pilot cited as a blueprint. NEPO supplier programme</td><td>Business support to tell firms</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#hep">Household Energy Payment</a></td><td>Gateshead receives &pound;8,793,900 core and &pound;293,900 discretionary. Payments from 4 January</td><td>Revenues colleagues</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#youth">Young people and work</a></td><td>Milburn response, Jobs Guarantee live with Ingeus for the North East, care leavers from April 2027, three Jobs Plans</td><td>Employment support and skills colleagues</td></tr>
+<tr><td><span class="rag a">Amber</span></td><td><a href="#timms">Timms Review</a></td><td>Recommends replacing Personal Independence Payment. White Paper in the new year</td><td>Nothing for us yet</td></tr>
+<tr><td><span class="rag g">Green</span></td><td><a href="#totalplace">Total Place 2.0</a></td><td>Five trailblazers build on the Place Based Budgets programme, whose NEMSA pilot works with young people at risk of offending in Gateshead and South Tyneside</td><td>Nothing for us</td></tr>
+<tr><td><span class="rag g">Green</span></td><td><a href="#housing">Housing</a></td><td>Housing fund determinations and a prospectus, affordable housing figures and a building safety review</td><td>Housing colleagues</td></tr>
+<tr><td><span class="rag g">Green</span></td><td><a href="#invest">Investment and computing</a></td><td>&pound;791bn infrastructure pipeline and &pound;9.8m for computing at Durham</td><td>Nothing for us</td></tr>
+<tr><td><span class="rag g">Green</span></td><td><a href="#curriculum">Curriculum and schools</a></td><td>Curriculum consultation to 7 February. Headteacher pilot in Mission North East areas</td><td>Nothing for us</td></tr>
+<tr><td><span class="rag g">Green</span></td><td><a href="#digital">Digital devolution fund</a></td><td>NEMSA gets up to &pound;500,000 for AI and data in public services</td><td>Nothing for us</td></tr>
+</tbody>
+</table>
+<p class="small">Red means something is required of us before the next edition on Friday 8 January 2027. Amber means it will require something later, with the date named. Green means noted, with no action expected.</p>
+
+<div class="actions">
+<h3>Top Actions This Month</h3>
+<ol>
+<li>The <a href="#hsra">High Street Rental Auctions Fund</a> opens in the <span class="deadline">week commencing 14 December</span>, and early applications are prioritised</li>
+<li>Applications for the <a class="deadline" href="https://www.gov.uk/government/news/thousands-of-manufacturers-given-more-time-to-apply-for-energy-cost-support">British Industrial Competitiveness Scheme</a> close at 11:59pm on <span class="deadline">14 December</span></li>
+<li>Consultations close on the <a href="https://www.northeast-ca.gov.uk/news/have-your-say-on-the-future-of-newcastle-and-gateshead">draft Newcastle and Gateshead Strategic Regeneration Framework</a> on <span class="deadline">6 January</span> and on <a href="https://www.northeast-ca.gov.uk/news/north-east-mayoral-strategic-authority-draft-budget-proposals-for-2027-28">NEMSA&rsquo;s draft budget</a> on <span class="deadline">8 January</span>, the day the next edition is published. 13 consultations in all close by then (<a href="#consultations">listed below</a>)</li>
+</ol>
+</div>
+
+<h2 id="s1">1. Fiscal Devolution and the Centre</h2>
+
+<div class="item a" id="lgfs">
+<p class="when">26 November &middot; MHCLG &middot; Local</p>
+<h3><span class="rag a">Amber</span>The 2027-28 Settlement Keeps Council Funding on Its Path, and Allocations Are Due in December</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The <a href="https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028">Local government finance policy statement 2027 to 2028</a> (MHCLG, 26 November 2026) previews the provisional settlement. Core Spending Power will be over &pound;80 billion in 2027-28, the core council tax referendum limit stays at 3%, and mayoral strategic authorities take a 20% share of business rates from April 2027, in place of existing grants of the same value, and keep 20% of future growth. The statement says the mayoral share &lsquo;will not affect constituent councils&rsquo; core Settlement funding&rsquo;, and sets the aim of councils and strategic authorities together keeping 100% of business rates by the end of the decade. It says further information, including allocations, comes &lsquo;at the provisional Settlement in December&rsquo;. The settlement had not been published by the morning of 9 December.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The settlement is Gateshead&rsquo;s funding for 2027-28, and the first year in which NEMSA gains from business rates growth anywhere in the region. On the standing fiscal devolution watch, nothing was published in the window on the retained income tax share, the equalisation design between councils and strategic authorities, or the Rewiring the State Delivery Plan, which the Fiscal Devolution Roadmap promised by the end of the year.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Read the provisional settlement for Gateshead&rsquo;s lines when it is published. Finance colleagues lead.</p></dd>
+</dl>
+</div>
+
+<div class="item g" id="totalplace">
+<p class="when">1 December &middot; Cabinet Office and MHCLG &middot; Local</p>
+<h3><span class="rag g">Green</span>Total Place Returns, Building on Pilots That Include Gateshead and South Tyneside</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The First Secretary of State <a href="https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services">announced &lsquo;Total Place 2.0&rsquo;</a> on 1 December 2026, with five trailblazers starting in the new year (Blackpool, Leicester, Middlesbrough, Southampton and Stoke-on-Trent) and a &pound;2.5 million fund. Learning will inform Total Place across the country, including in the forthcoming Rewiring the State plan. It builds on the <a href="https://www.gov.uk/government/publications/place-based-budgets-programme">Place Based Budgets programme</a>, updated the same day, where NEMSA&rsquo;s pilot focuses on &lsquo;young people at risk of offending in Gateshead and South Tyneside&rsquo;. On 17 November the Cabinet Office <a href="https://www.gov.uk/government/news/alan-milburn-appointed-chair-of-the-new-youth-opportunities-unit">set up a Youth Opportunities Unit</a> at the centre of government, chaired by the author of the Milburn Review, to unblock delivery on reducing the number of young people not in education, employment or training.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>A national pilot for coordinating local funding around people is already running with young people at risk of offending in Gateshead and South Tyneside. The programme guidance sets out a phased timeline to 2029 and an evaluation framework, so the pilots, including the borough&rsquo;s, will be evaluated.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Nothing for us. Colleagues running the pilot will have the update.</p></dd>
+</dl>
+</div>
+
+<h2 id="s2">2. High Streets, Place and Planning</h2>
+
+<div class="item r" id="hsra">
+<p class="when">Updated 26 November &middot; MHCLG &middot; Visitor</p>
+<h3><span class="rag r">Red</span>High Street Rental Auctions Fund Now Opens the Week of 14 December</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>MHCLG moved the opening of the &pound;10 million <a href="https://www.gov.uk/government/publications/high-street-rental-auctions-grants-for-local-authorities">High Street Rental Auctions Fund</a> to the week commencing 14 December 2026, from 7 December, and before that from 23 November. Councils can also claim a new burdens grant of up to &pound;5,223 per auction for auction, marketing and legal costs.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>Early applications are prioritised, so the new opening week is the date that matters for regeneration colleagues.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Regeneration colleagues decide whether to apply in the opening weeks.</p></dd>
+</dl>
+</div>
+
+<div class="item a" id="sds">
+<p class="when">2 December &middot; MHCLG &middot; Local</p>
+<h3><span class="rag a">Amber</span>The North East Will Prepare a Spatial Development Strategy, Led by the Mayor</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>MHCLG <a href="https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure">confirmed 34 sub-regional areas</a> on 2 December 2026 that must prepare a spatial development strategy, a plan for homes, jobs and infrastructure across council boundaries. The North East is one of them. Mayors lead the strategies in their areas. Where there is no mayor, councils work together. Funding for the authorities preparing them will be set out later this financial year. MHCLG also took the draft label off its guidance for the new local plan-making system the same day, with more guidance still to come.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>Gateshead&rsquo;s housing and employment land will sit within a NEMSA-wide strategy as well as the borough&rsquo;s own plan, which matters most for sites and transport that cross the borough boundary. The draft Newcastle and Gateshead Strategic Regeneration Framework, out to consultation until 6 January, is a joint 25-year plan for the urban core.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Planning colleagues will have it. Nothing for us before the funding details, due by the end of March 2027.</p></dd>
+</dl>
+</div>
+
+<div class="item a" id="audit">
+<p class="when">30 November &middot; MHCLG &middot; Local</p>
+<h3><span class="rag a">Amber</span>A New Local Audit Office, and a Proposal to Scrap the Transparency Code</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>MHCLG <a href="https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money">launched the Local Audit Office</a> on 30 November 2026 to appoint and oversee the auditors of councils, police and fire bodies. It opened consultations on a <a href="https://www.gov.uk/government/consultations/proposal-to-abolish-the-local-government-transparency-code">proposal to abolish the Local Government Transparency Code 2015</a> and on <a href="https://www.gov.uk/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds">account publication requirements</a>, both closing on 8 February 2027. Gateshead is not on the updated list of bodies that missed an audit backstop.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The code requires councils to publish spending over &pound;500, contracts over &pound;5,000 and their land and buildings. The consultation says contract and asset information is also published under the Procurement Act 2023 and in annual accounts, so the transaction-level spending data, a source for community wealth building analysis of council spend with local firms, is the part with no other requirement named.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>We could respond to the transparency code consultation on how we use the data, by 8 February.</p></dd>
+</dl>
+</div>
+
+<div class="item g" id="housing">
+<p class="when">26 November to 8 December &middot; MHCLG &middot; Local</p>
+<h3><span class="rag g">Green</span>Housing Funds, Affordable Housing Figures and a Building Safety Review</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>MHCLG published <a href="https://www.gov.uk/government/statistics/affordable-housing-supply-in-england-2025-to-2026">Affordable housing supply in England: 2025 to 2026</a> on 8 December 2026, grant determinations for the <a href="https://www.gov.uk/government/publications/local-authority-housing-fund-round-4">Local Authority Housing Fund Round 4</a>, a <a href="https://www.gov.uk/government/publications/community-led-housing-pre-development-fund-grant-competition-prospectus">Community-led Housing Pre-development Fund</a> prospectus for organisations (applications 14 December 2026 to 14 January 2027), and launched an independent review of the building safety system on 7 December. England had 66,897 affordable homes delivered in 2025-26, 43,926 of them for rent. Gateshead had 180 (151 for rent), against 191 in 2024-25, our totals from the published open data, which count acquisitions as well as new build.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The Round 4 allocations are for councils&rsquo; temporary accommodation. The pre-development fund is for organisations that will lend to community-led schemes. Affordable completions in the borough move a lot from year to year, so one year says little.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Housing colleagues will have them.</p></dd>
+</dl>
+</div>
+
+<h2 id="s3">3. Local Business and Investment</h2>
+
+<div class="item r" id="bics">
+<p class="when">30 November &middot; BIST &middot; Local</p>
+<h3><span class="rag r">Red</span>Manufacturers Have Until 14 December to Apply for Help With Electricity Costs</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The government <a href="https://www.gov.uk/government/news/thousands-of-manufacturers-given-more-time-to-apply-for-energy-cost-support">extended the application window</a> for the British Industrial Competitiveness Scheme to 11:59pm on 14 December 2026. From April 2027 the scheme cuts electricity costs for eligible manufacturers by up to 25%, with savings of up to &pound;40 per megawatt-hour, and the extension is to let as many eligible firms as possible apply, smaller and micro businesses included.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>Last month&rsquo;s deadline of 30 November has moved, so manufacturers who missed it can still apply.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Business support colleagues may want to remind manufacturers before 14 December.</p></dd>
+</dl>
+</div>
+
+<div class="item a" id="enterprise">
+<p class="when">1 to 4 December &middot; BIST, HM Treasury and DWP &middot; Local</p>
+<h3><span class="rag a">Amber</span>A &pound;35 Million Push for Young Entrepreneurs, and Help for Small Firms</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The government <a href="https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs">confirmed &pound;30 million over three years</a> for the Young Entrepreneurs Allowance on 3 December 2026, with a pilot next year, and &pound;5 million for Youth Guarantee enterprise support pilots delivered through mayoral strategic authorities for 18 to 24 year olds. It says a North East enterprise pilot, supported by NEMSA among others, &lsquo;created a potential blueprint that could be expanded across the country&rsquo;. The <a href="https://www.gov.uk/business-finance-support/nepo-supplier-partnership-programme">NEPO Supplier Partnership Programme</a> helps North East and Tees Valley firms win public sector contracts, and DWP is funding <a href="https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness">free training for small business managers</a> on employee health until March 2027.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The &pound;5 million enterprise pilots run through mayoral strategic authorities, so any North East pilot would come through NEMSA. The NEPO programme and the manager training are open to Gateshead firms now, and the manager training is free. The NEPO programme also serves the council&rsquo;s community wealth building aim of more local suppliers.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Business support colleagues may want to tell firms about the NEPO programme and the training.</p></dd>
+</dl>
+</div>
+
+<div class="item a" id="hep">
+<p class="when">2 December &middot; MHCLG &middot; Local</p>
+<h3><span class="rag a">Amber</span>Gateshead Will Receive &pound;8,793,900 to Pay the &pound;100 Household Energy Payment</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>MHCLG published council allocations for the <a href="https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities">Household Energy Payment 2027</a> on 2 December 2026. Gateshead&rsquo;s core allocation is &pound;8,793,900 and its discretionary fund &pound;293,900. Payments start as soon as possible from 4 January 2027 and the scheme closes on 31 May 2027.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The core allocation implies payments to approximately 87,900 Gateshead homes, our division of the allocation by &pound;100 (MHCLG counts estimated eligible dwellings).</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Revenues colleagues have the letter. Nothing for us before 4 January.</p></dd>
+</dl>
+</div>
+
+<div class="item g" id="invest">
+<p class="when">2 to 8 December &middot; NISTA, HM Treasury, Cabinet Office and BIST</p>
+<h3><span class="rag g">Green</span>The Infrastructure Pipeline Grows to &pound;791 Billion, and &pound;9.8 Million for Computing at Durham</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The <a href="https://www.gov.uk/government/news/infrastructure-pipeline-includes-73-bn-more-investment-supporting-skills-jobs-and-growth">Infrastructure Pipeline</a> (NISTA and HM Treasury, 2 December 2026) now covers &pound;791 billion of planned investment across 1,234 projects, programmes and funds over the next decade, &pound;73 billion more than in March. The government reported <a href="https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware">over &pound;300 million invested in advanced computing hardware</a> in six months (8 December), including &pound;9.8 million for a test system at Durham University, and names the North East among the country&rsquo;s computing and semiconductor clusters. The <a href="https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act">Employment Rights Act timeline</a> was updated on 25 November and 2 December.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The pipeline is the list contractors and investors plan from. Whether it holds North East or Gateshead projects needs a look at the dataset itself.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Nothing for us.</p></dd>
+</dl>
+</div>
+
+<h2 id="s4">4. Labour Market and Skills</h2>
+
+<div class="item a" id="youth">
+<p class="when">17 November to 8 December &middot; DWP, BIST, DCMS, MOD and DESNZ &middot; Local</p>
+<h3><span class="rag a">Amber</span>A New Settlement for Young People, the Jobs Guarantee Live, and Three Industry Jobs Plans</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The government <a href="https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure">responded to the Milburn Young People and Work Review</a> on 17 November 2026. New locally led youth services will bring employment, health and skills support together &lsquo;starting from next year&rsquo;, and next steps on welfare reform come &lsquo;in the coming weeks&rsquo; before a White Paper in the new year. The national rollout of the <a href="https://www.gov.uk/government/publications/jobs-guarantee">Jobs Guarantee</a> went live on 23 November 2026 and runs to 1 November 2028, with Ingeus UK Ltd the delivery partner for the North East and Tees Valley. From April 2027, <a href="https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme">care leavers aged 18 to 24 can join from day one</a> of a Universal Credit claim.</p><p>Jobs Plans followed for <a href="https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country">advanced manufacturing</a> (45,000 apprenticeships a year from 2030 for young people, 6 December), the <a href="https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries">creative industries</a> (a Creative Places Skills Charter signed by more than 30 businesses, which brings in the creative sector plan&rsquo;s seven strategic authorities, 7 December) and <a href="https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment">defence</a> (8 December). The clean energy industry <a href="https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets">pledged tens of thousands of placements</a> for young people out of work or education on 30 November, including a National Grid programme with its first cohort in Newcastle this December.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>Most of this lands on 18 to 24 year olds out of work, where the borough&rsquo;s evidence is weakest. The delivery routes run through NEMSA and local partners, and the clean energy cohort in Newcastle is the nearest named delivery to the borough.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Employment support and skills colleagues will want the Jobs Guarantee contact and the plans. Nothing for us before April 2027.</p></dd>
+</dl>
+</div>
+
+<div class="item a" id="timms">
+<p class="when">24 November &middot; DWP</p>
+<h3><span class="rag a">Amber</span>The Timms Review Recommends Replacing Personal Independence Payment</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>The <a href="https://www.gov.uk/government/news/timms-review-recommends-overhaul-of-disability-benefits-system">Timms Review final report</a> (24 November 2026) recommends replacing Personal Independence Payment with a reformed benefit that reflects people&rsquo;s extra costs and barriers, with a new assessment. The government accepted two recommendations at once, a fast-track route for severe, well-evidenced conditions and fewer award reviews for lifelong conditions, and will respond to the rest alongside the Milburn Review before a White Paper in the new year.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>Long-term sickness accounts for about a third of economically inactive residents (32.6% of those aged 16 to 64, &plusmn;10.7 points, <a href='https://www.nomisweb.co.uk/'>Annual Population Survey</a>, Jul 2025 to Jun 2026), so the shape of disability benefits matters to how many residents can move towards work.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Nothing for us until the White Paper.</p></dd>
+</dl>
+</div>
+
+<div class="item g" id="curriculum">
+<p class="when">29 and 30 November &middot; DfE</p>
+<h3><span class="rag g">Green</span>A New National Curriculum With More Room for Technical Subjects</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>DfE opened a <a href="https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child">consultation on the new national curriculum</a> on 30 November 2026, closing on 7 February 2027, and proposed a change to the Progress 8 school measure to give creative, technical and vocational subjects equal status with academic ones. Teaching of the new curriculum starts in September 2028. The government and Ofsted also announced changes to school accountability on 8 December, including a &pound;15,000 incentive pilot to attract headteachers to the most challenging schools in the areas supported by Mission North East.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>Technical routes at 14 to 16 feed post-16 choices. The changes land after the window that matters for today&rsquo;s 18 to 24 year olds.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Nothing for us. Skills colleagues may want to respond.</p></dd>
+</dl>
+</div>
+
+<h2 id="s5">5. AI, Digital and the Testbed Objective</h2>
+
+<div class="item g" id="digital">
+<p class="when">2 to 9 December &middot; DCMS &middot; Digital</p>
+<h3><span class="rag g">Green</span>NEMSA Gets Up to &pound;500,000 to Test AI and Data in Public Services</h3>
+<dl>
+<dt>What changed?</dt>
+<dd><p>DCMS announced the <a href="https://www.gov.uk/government/news/mayors-handed-9m-to-fix-everyday-problems-with-ai-and-tech">Digital Devolution Accelerator Fund</a> on 9 December 2026, giving 18 strategic authorities up to &pound;500,000 each to explore how the data they hold can spot problems earlier and join up services. NEMSA is one of them. DCMS also launched the <a href="https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme">National Cloud Infrastructure Programme</a> on 2 December, bringing government&rsquo;s cloud buying together with the first stage expected from late 2027, and aiming to give British tech firms more chances to supply the public sector.</p></dd>
+<dt>Why it matters?</dt>
+<dd><p>The fund goes to NEMSA, so any testbed work touching Gateshead will come through NEMSA&rsquo;s plans. The cloud programme is a route into public sector supply for the region&rsquo;s digital firms.</p></dd>
+<dt>What should we do?</dt>
+<dd><p>Nothing for us. Digital colleagues may want to ask NEMSA how it plans to use the fund.</p></dd>
+</dl>
+</div>
+
+
+<h2 id="consultations">6. Current Consultations and Calls for Evidence</h2>
+<p>Open consultations on our themes, soonest first. Dates in red fall on or before the day of the next edition.</p>
+<table>
+<thead><tr><th>Consultation</th><th>Who</th><th>Why it matters here</th><th>Closes</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.gov.uk/government/consultations/regulating-technical-qualifications-in-t-levels">Regulating technical qualifications in T Levels</a></td><td>Ofqual</td><td>Technical routes at 16 to 18</td><td><span class="deadline">10 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/child-employment-regulatory-framework">The child employment regulatory framework</a></td><td>DfE</td><td>Part-time work by school-age young people</td><td><span class="deadline">13 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement">The revised code of practice on dismissal and re-engagement</a></td><td>BIST</td><td>Employer practice. Business support colleagues may want it</td><td><span class="deadline">17 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/extending-awaabs-law-to-private-rented-tenancies-and-to-licences">Extending Awaab's Law to private rented tenancies and licences</a></td><td>MHCLG</td><td>Private rented housing standards</td><td><span class="deadline">18 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/amending-licensing-restrictions-for-18-and-19-year-old-bus-and-coach-drivers">Licensing for 18 and 19 year old bus and coach drivers</a></td><td>DfT</td><td>A route into work for young people</td><td><span class="deadline">18 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/post-16-level-2-and-3-qualifications-2028-health-and-care">Post-16 level 2 and 3 qualifications for health and care and for science</a></td><td>DfE</td><td>Post-16 technical offer</td><td><span class="deadline">23 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/data-standard-for-planning-applications">A data standard for planning applications</a></td><td>MHCLG</td><td>Planning data the council publishes</td><td><span class="deadline">30 Dec</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/reform-of-the-crichel-down-rules">Reform of the Crichel Down Rules</a></td><td>MHCLG</td><td>Land for regeneration</td><td><span class="deadline">6 Jan</span></td></tr>
+<tr><td><a href="https://www.northeast-ca.gov.uk/news/have-your-say-on-the-future-of-newcastle-and-gateshead">The draft Newcastle and Gateshead Strategic Regeneration Framework</a></td><td>NEMSA, Newcastle and Gateshead councils</td><td>The 25-year plan for the urban core. We could respond with the economic evidence</td><td><span class="deadline">6 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/post-16-level-2-and-3-qualifications-2028-enterprise-and-professional-services">Post-16 qualifications from 2028 in enterprise and professional services</a></td><td>DfE</td><td>Post-16 technical offer</td><td><span class="deadline">8 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/draft-national-policy-statement-for-data-centres">The draft National Policy Statement for Data Centres</a></td><td>BIST</td><td>Data centre siting, Digital</td><td><span class="deadline">8 Jan</span></td></tr>
+<tr><td><a href="https://www.northeast-ca.gov.uk/news/north-east-mayoral-strategic-authority-draft-budget-proposals-for-2027-28">NEMSA's draft budget for 2027/28</a></td><td>NEMSA</td><td>NEMSA spending on skills, business support and transport</td><td><span class="deadline">8 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/makework-pay-employment-status-reform-and-protections-for-the-self-employed">Employment status reform and protections for the self-employed</a></td><td>BIST</td><td>Self-employed residents and small firms</td><td><span class="deadline">8 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/calls-for-evidence/lle-how-and-when-loan-payments-are-made">How Lifelong Learning Entitlement loan payments are made</a> (call for evidence)</td><td>DfE</td><td>Adult learning</td><td><span>11 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/post-16-level-2-and-3-qualifications-2028-engineering-and-manufacturing">Post-16 level 2 and 3 qualifications for engineering and manufacturing, and for sport and leisure</a></td><td>DfE</td><td>Post-16 technical offer</td><td><span>12 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/post-16-level-2-and-3-qualifications-2028-construction">Post-16 qualifications from 2028 in construction</a></td><td>DfE</td><td>Post-16 technical offer</td><td><span>12 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/e-invoicing-digital-reporting">E-invoicing digital reporting</a></td><td>HMRC</td><td>Burden on small firms</td><td><span>20 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/machine-games-duty-changing-who-is-liable-for-the-duty">Who is liable for Machine Games Duty</a></td><td>HMRC</td><td>Adult gaming centres on high streets, Visitor</td><td><span>20 Jan</span></td></tr>
+<tr><td><a href="https://consultations.ons.gov.uk/external-affairs/reducing-tables-in-monthly-cpi-reference-table/">Reducing the monthly consumer price inflation reference tables</a></td><td>ONS</td><td>Which inflation tables stay published. No underlying data would be removed</td><td><span>27 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/calls-for-evidence/vat-treatment-of-travel-services-in-relation-to-the-tour-operators-margin-scheme">The VAT treatment of travel services</a> (call for evidence)</td><td>HMRC</td><td>Tour operators, Visitor</td><td><span>31 Jan</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/introducing-an-edtech-and-ai-product-safety-certification-scheme">An EdTech and AI product safety certification scheme</a></td><td>DfE</td><td>Digital</td><td><span>4 Feb</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child">The new national curriculum</a></td><td>DfE</td><td>Technical subjects at 14 to 16</td><td><span>7 Feb</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/local-audit-account-publication-requirements-and-psaa-surplus-funds">Local audit account publication requirements and PSAA surplus funds</a></td><td>MHCLG</td><td>Council accounts</td><td><span>8 Feb</span></td></tr>
+<tr><td><a href="https://www.gov.uk/government/consultations/proposal-to-abolish-the-local-government-transparency-code">Abolishing the local government transparency code</a></td><td>MHCLG</td><td>Council spending and contract data. We could respond</td><td><span>8 Feb</span></td></tr>
+</tbody>
+</table>
+
+<h2 id="forward">7. The Month Ahead</h2>
+<p>The dates that matter before the next edition on Friday 8 January 2027 are the rental auctions fund and the electricity scheme deadline in the week of 14 December, the provisional local government finance settlement in December, and the regeneration framework and NEMSA budget consultations on 6 and 8 January. The Bank of England announces its rate decision on 17 December, and the Rewiring the State Delivery Plan is promised by the end of the year. Councils start paying the Household Energy Payment on 4 January. The full forward look is in the <a href="../horizon/index.html">Horizon Calendar</a>.</p>
+
+<h2 id="checked">8. Theme Notes and the Full Watch Frame</h2>
+<details class="fold">
+<summary>Theme notes and what was checked &middot; gov.uk feeds for the Cabinet Office, HM Treasury, MHCLG, DWP, DfE, BIST, DCMS, DESNZ, Skills England and the watched advisory bodies, every bill in the Parliament bills feed, and NEMSA&rsquo;s news listing (no dated items returned; the two NEMSA consultation pages were read)</summary>
+<div class="foldbody">
+<table>
+<thead><tr><th>Theme</th><th>Position at 9 December 2026</th></tr></thead>
+<tbody>
+<tr><td>Procurement and social value</td><td>No change in the window. The Public Procurement Common Framework (Cabinet Office, 26 November) sets how the UK and devolved governments work together on procurement rules and adds nothing for councils. The procurement policy statement is still due by March 2027</td></tr>
+<tr><td>Community wealth building</td><td>Changed. The NEPO Supplier Partnership Programme supports North East firms bidding for public contracts. A proposal to abolish the transparency code would change the council spend data used for this analysis. The mandatory community benefit funds paper (DESNZ, 3 December) was not read in full</td></tr>
+<tr><td>Anchor institutions</td><td>No change found</td></tr>
+<tr><td>AI and digital inclusion</td><td>Changed. Digital Devolution Accelerator Fund with NEMSA included, National Cloud Infrastructure Programme. The Essential Digital Skills Framework (30 November) was not read in full. The sponsor of the North East AI Growth Zone is still not stated on gov.uk</td></tr>
+<tr><td>Skills</td><td>Changed. Milburn response, Jobs Plans for advanced manufacturing, creative industries and defence, the curriculum consultation and Skills England&rsquo;s guide for small employers (2 December)</td></tr>
+<tr><td>Productivity</td><td>Changed. Infrastructure Pipeline update and advanced computing investment</td></tr>
+<tr><td>Local business news</td><td>Changed. Young Entrepreneurs Allowance, the BICS extension, NEPO supplier programme and free manager training</td></tr>
+<tr><td>Visitor economy and spending</td><td>Changed. The Visitor Levy (England) Bill had its Commons second reading on 16 November and committee sittings on 1, 3 and 8 December, and is now at report stage. The Sporting Events Bill finished its passage through both Houses on 18 November. No visitor economy funding item found in the DCMS feed</td></tr>
+<tr><td>High streets and placemaking</td><td>Changed. Rental auctions fund opening moved again, spatial development strategy areas confirmed</td></tr>
+<tr><td>Fiscal devolution</td><td>No change in the window on the retained income tax share, equalisation or the Rewiring the State Delivery Plan. The provisional settlement is still awaited</td></tr>
+</tbody>
+</table>
+<p class="small">Not reached or not read in full this month were NEMSA&rsquo;s news listing, which returned no dated items, the Milburn final report text, the Essential Digital Skills Framework, the community benefit funds paper, and the outcome of the Pride in Place Phase 2 plans due on 30 November.</p>
+</div>
+</details>
+
+<details class="fold">
+<summary>Also noted this month &middot; 14 items with no action</summary>
+<div class="foldbody">
+<table>
+<thead><tr><th>Date</th><th>Who</th><th>Item</th><th>Flag</th></tr></thead>
+<tbody>
+<tr><td>24 Nov</td><td>DWP</td><td><a href="https://www.gov.uk/government/publications/youth-jobs-grant">Youth Jobs Grant page updated</a></td><td>Local. Up to &pound;3,000 per job for employers hiring 18 to 24 year olds on Universal Credit for six months or more</td></tr>
+<tr><td>26 Nov</td><td>Cabinet Office</td><td>Public Procurement Common Framework</td><td>None</td></tr>
+<tr><td>30 Nov</td><td>MHCLG</td><td>Awaab&rsquo;s Law Phase 2 for social landlords</td><td>Local</td></tr>
+<tr><td>1 Dec</td><td>DCMS</td><td><a href="https://www.gov.uk/government/news/9-in-10-homes-can-now-get-gigabit-broadband-as-government-rollout-gathers-pace">Nine in ten homes can now get gigabit broadband</a></td><td>Digital</td></tr>
+<tr><td>1 Dec</td><td>DCMS</td><td>Ticket touting to be banned</td><td>Visitor</td></tr>
+<tr><td>2 Dec</td><td>Skills England</td><td><a href="https://www.gov.uk/government/publications/skills-for-smes-helping-smaller-employers-use-the-skills-system">Skills for SMEs, a guide for smaller employers</a></td><td>Local</td></tr>
+<tr><td>3 Dec</td><td>DESNZ</td><td>Mandatory community benefit funds for generation, working paper and response</td><td>Local</td></tr>
+<tr><td>4 Dec</td><td>HM Treasury</td><td><a href="https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer">&pound;1.2bn to the Mineworkers&rsquo; Pension Scheme, around &pound;18 a week more from April 2027</a></td><td>None</td></tr>
+<tr><td>7 Dec</td><td>BIST</td><td>UK-Switzerland trade agreement signed</td><td>None</td></tr>
+<tr><td>3 to 9 Dec</td><td>Cabinet Office</td><td>Ransomware payment measures and a cyber security call to action</td><td>Digital</td></tr>
+<tr><td>16 Nov to 8 Dec</td><td>Parliament</td><td><a href="https://bills.parliament.uk/bills/4320">Visitor Levy (England) Bill</a>, second reading and committee, now at report stage</td><td>Visitor, Local</td></tr>
+<tr><td>18 Nov</td><td>Parliament</td><td><a href="https://bills.parliament.uk/bills/4127">Sporting Events Bill [HL]</a>, passed both Houses on 18 November, Royal Assent not yet recorded</td><td>Visitor</td></tr>
+<tr><td>3 Dec</td><td>Parliament</td><td><a href="https://bills.parliament.uk/bills/4319">Energy Independence Bill</a>, Commons second reading, now in committee</td><td>Local</td></tr>
+<tr><td>12 Nov to Dec</td><td>Parliament</td><td><a href="https://bills.parliament.uk/bills/4305">Building Safety (Remediation of Unsafe Cladding etc) Bill</a> and <a href="https://bills.parliament.uk/bills/4126">Social Housing Bill</a>, both at Commons report stage</td><td>Local</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+
+<h2 id="sources">9. Sources</h2>
+<ul class="sources">
+<li><a href="https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028">Local government finance policy statement 2027 to 2028</a> (MHCLG, 26 November 2026)</li>
+<li><a href="https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services">One size fits none</a> (Cabinet Office, 1 December 2026) and <a href="https://www.gov.uk/government/publications/place-based-budgets-programme">Place Based Budgets: programme</a> (MHCLG, updated 1 December 2026)</li>
+<li><a href="https://www.gov.uk/government/publications/high-street-rental-auctions-grants-for-local-authorities">High Street Rental Auctions: grants for local authorities</a> (MHCLG, updated 26 November 2026)</li>
+<li><a href="https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure">New cross-boundary areas confirmed</a> (MHCLG, 2 December 2026)</li>
+<li><a href="https://www.gov.uk/government/news/local-audit-overhaul-to-better-protect-taxpayers-money">Local audit overhaul</a> and the two consultations (MHCLG, 30 November 2026)</li>
+<li><a href="https://www.gov.uk/government/statistics/affordable-housing-supply-in-england-2025-to-2026">Affordable housing supply in England: 2025 to 2026</a> and its open data (MHCLG, 8 December 2026)</li>
+<li><a href="https://www.gov.uk/government/collections/british-industrial-competitiveness-scheme">British Industrial Competitiveness Scheme</a> (BIST, updated 30 November 2026)</li>
+<li><a href="https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs">Young Entrepreneurs Allowance announcement</a> (3 December 2026)</li>
+<li><a href="https://www.gov.uk/government/publications/household-energy-payment-2027-guidance-for-billing-authorities">Household Energy Payment 2027 guidance, Annexes B and C</a> (MHCLG, updated 2 December 2026)</li>
+<li><a href="https://www.gov.uk/government/news/infrastructure-pipeline-includes-73-bn-more-investment-supporting-skills-jobs-and-growth">Infrastructure Pipeline update</a> (NISTA and HM Treasury, 2 December 2026)</li>
+<li><a href="https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure">Government response to the Milburn Review</a> (DWP, 17 November 2026) and <a href="https://www.gov.uk/government/publications/jobs-guarantee">Jobs Guarantee</a> (DWP, updated 23 November 2026)</li>
+<li><a href="https://www.gov.uk/government/publications/industrial-strategy-jobs-plans">Industrial Strategy Jobs Plans</a> (BIST, updated 8 December 2026)</li>
+<li><a href="https://www.gov.uk/government/news/timms-review-recommends-overhaul-of-disability-benefits-system">Timms Review final report</a> (DWP, 24 November 2026)</li>
+<li><a href="https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child">Education for all, national curriculum consultation</a> (DfE, 30 November 2026)</li>
+<li><a href="https://www.gov.uk/government/news/mayors-handed-9m-to-fix-everyday-problems-with-ai-and-tech">Digital Devolution Accelerator Fund</a> (DCMS, 9 December 2026)</li>
+<li>UK Parliament Bills API, every bill in the session, read 9 December 2026 for movement since 12 November</li>
+<li>Closing dates for every consultation in section 6 read from its gov.uk page on 9 December 2026, or from the NEMSA and ONS pages on 3 December 2026</li>
+</ul>
+
+<div class="docfoot">Prepared by Nathaniel Adams. This is an independent, unofficial product. Policy scan run 9 December 2026, covering 12 November to 9 December 2026. Free public official sources only. Summaries are not legal advice, so check source documents before citing. Seventh edition, replacing the 12 November 2026 edition. Next edition Friday 8 January 2027.</div>
+
+</article></div>
+
+</body>
+</html>

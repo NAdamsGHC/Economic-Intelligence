@@ -1,9 +1,9 @@
 {
   "title": "Horizon Calendar",
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "window": {
     "from": "2026-09-28",
-    "ons_to": "2027-06-07"
+    "ons_to": "2027-06-13"
   },
   "categories": {
     "data": "Data release",
@@ -18,374 +18,6 @@
     "bill": "Bill stage in Parliament"
   },
   "items": [
-    {
-      "id": "ons-businessdemography2025",
-      "date": "2026-11-19",
-      "title": "Business demography 2025",
-      "category": "data",
-      "rag": "a",
-      "status": "published",
-      "why": "Published. Gateshead's business births rose to 750 in 2025 and deaths fell to 610, and five-year survival for businesses born in 2020 is 41.3% against 37.5% for England.",
-      "source": {
-        "name": "ONS, Business Demography, UK reference tables, 2025 edition, 19 November 2026",
-        "url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable"
-      },
-      "verified": "2026-11-19",
-      "time": "09:30"
-    },
-    {
-      "id": "school-exclusion-cfe",
-      "date": "2026-11-19",
-      "time": "23:59",
-      "title": "Call for evidence closes on school exclusion reform",
-      "category": "consultation",
-      "rag": "g",
-      "status": "published",
-      "why": "Exclusion and absence are linked to young people becoming NEET. A matter for education colleagues.",
-      "source": {
-        "name": "DfE, School exclusion reform, call for evidence, 15 October 2026",
-        "url": "https://www.gov.uk/government/calls-for-evidence/school-exclusion-reform"
-      },
-      "verified": "2026-11-09",
-      "first_logged": "whats-new-2026-10-19"
-    },
-    {
-      "id": "bill-4134-20779",
-      "date": "2026-11-20",
-      "title": "Lords second reading of the European Union (Withdrawal Arrangements) Bill [HL]",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Private members' (Lords) bill with no advisor flag. A Bill to make provision to modify the effect on domestic law of arrangements relating to the withdrawal of the United Kingdom from the European Union; and for connected purposes. Documents published: yes (1) (Bill text).",
-      "source": {
-        "name": "UK Parliament, Bills site, European Union (Withdrawal Arrangements) Bill [HL] stages",
-        "url": "https://bills.parliament.uk/bills/4134/stages"
-      },
-      "verified": "2026-11-16",
-      "bill_stage_now": "Lords second reading",
-      "bill_documents": "Yes (1)",
-      "routine": true
-    },
-    {
-      "id": "bill-4136-20782",
-      "date": "2026-11-20",
-      "title": "Lords second reading of the Corporate Waste Responsibility Bill [HL]",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Private members' (Lords) bill with no advisor flag. A Bill to require large companies to appoint a named director responsible for compliance with statutory waste duty of care obligations; to make such companies financially responsible for the clean-up and clearance of waste they have generated or controlled where that waste is mismanaged and the duty of care has not been discharged; and for connected purposes. Documents published: yes (2) (Bill text, Committee report).",
-      "source": {
-        "name": "UK Parliament, Bills site, Corporate Waste Responsibility Bill [HL] stages",
-        "url": "https://bills.parliament.uk/bills/4136/stages"
-      },
-      "verified": "2026-11-16",
-      "bill_stage_now": "Lords second reading",
-      "bill_documents": "Yes (2)",
-      "routine": true
-    },
-    {
-      "id": "bill-4144-20798",
-      "date": "2026-11-20",
-      "title": "Lords second reading of the Complications from Abortions (Annual Report) Bill [HL]",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Private members' (Lords) bill with no advisor flag. A Bill to require the Secretary of State to publish an annual report on complications from abortions in England; and for connected purposes. Documents published: yes (1) (Bill text).",
-      "source": {
-        "name": "UK Parliament, Bills site, Complications from Abortions (Annual Report) Bill [HL] stages",
-        "url": "https://bills.parliament.uk/bills/4144/stages"
-      },
-      "verified": "2026-11-16",
-      "bill_stage_now": "Lords second reading",
-      "bill_documents": "Yes (1)",
-      "routine": true
-    },
-    {
-      "id": "uk-eu-summit-2026",
-      "date": "2026-11-20",
-      "title": "Second UK-EU summit, Brussels",
-      "category": "policy",
-      "rag": "g",
-      "status": "published",
-      "why": "Possible deals on trade costs and red tape for businesses.",
-      "source": {
-        "name": "No.10, Prime Minister to attend UK-EU summit in Brussels on 20 November, 12 October 2026",
-        "url": "https://www.gov.uk/government/news/prime-minister-to-attend-uk-eu-summit-in-brussels-on-20-november"
-      },
-      "verified": "2026-11-23",
-      "first_logged": "whats-new-2026-10-14"
-    },
-    {
-      "id": "ons-publicsectorfinancesukoctober2026",
-      "date": "2026-11-20",
-      "title": "Public sector finances",
-      "category": "data",
-      "rag": "g",
-      "status": "published",
-      "why": "Fiscal backdrop.",
-      "source": {
-        "name": "ONS release calendar",
-        "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukoctober2026"
-      },
-      "verified": "2026-11-16",
-      "time": "07:00",
-      "routine": true
-    },
-    {
-      "id": "corporate-tax-simplification",
-      "date": "2026-11-21",
-      "time": "23:59",
-      "title": "Consultation closes on corporate tax simplification for business investment",
-      "category": "consultation",
-      "rag": "g",
-      "status": "published",
-      "why": "Changes to how business investment is treated for tax. Relevant to the investment case for firms in the borough.",
-      "source": {
-        "name": "HM Treasury, opened 28 October 2026",
-        "url": "https://www.gov.uk/government/consultations/corporate-tax-simplification-for-business-investment"
-      },
-      "verified": "2026-11-16",
-      "first_logged": "horizon scan"
-    },
-    {
-      "id": "bill-4296-21307",
-      "date": "2026-11-23",
-      "title": "Lords committee stage of the Church Appointments (Repeal of Discriminatory Provision) Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to Repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments. Documents published: yes (14) (Bill text, Explanatory Notes, Library briefing, Committee report, 3 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Church Appointments (Repeal of Discriminatory Provision) Bill stages",
-        "url": "https://bills.parliament.uk/bills/4296/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Lords committee stage",
-      "bill_documents": "Yes (14)"
-    },
-    {
-      "id": "bill-4296-21308",
-      "date": "2026-11-23",
-      "title": "Lords report stage of the Church Appointments (Repeal of Discriminatory Provision) Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to Repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments. Documents published: yes (14) (Bill text, Explanatory Notes, Library briefing, Committee report, 3 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Church Appointments (Repeal of Discriminatory Provision) Bill stages",
-        "url": "https://bills.parliament.uk/bills/4296/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Lords committee stage",
-      "bill_documents": "Yes (14)"
-    },
-    {
-      "id": "bill-4296-21309",
-      "date": "2026-11-23",
-      "title": "Lords third reading of the Church Appointments (Repeal of Discriminatory Provision) Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to Repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments. Documents published: yes (14) (Bill text, Explanatory Notes, Library briefing, Committee report, 3 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Church Appointments (Repeal of Discriminatory Provision) Bill stages",
-        "url": "https://bills.parliament.uk/bills/4296/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Lords committee stage",
-      "bill_documents": "Yes (14)"
-    },
-    {
-      "id": "bill-4316-21306",
-      "date": "2026-11-23",
-      "title": "Commons second reading of the Finance Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to make provision in connection with finance. Documents published: yes (9) (Bill text, Explanatory Notes).",
-      "source": {
-        "name": "UK Parliament, Bills site, Finance Bill stages",
-        "url": "https://bills.parliament.uk/bills/4316/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons second reading",
-      "bill_documents": "Yes (9)"
-    },
-    {
-      "id": "bill-4316-21352",
-      "date": "2026-11-23",
-      "title": "Commons programme motion of the Finance Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to make provision in connection with finance. Documents published: yes (9) (Bill text, Explanatory Notes).",
-      "source": {
-        "name": "UK Parliament, Bills site, Finance Bill stages",
-        "url": "https://bills.parliament.uk/bills/4316/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons second reading",
-      "bill_documents": "Yes (9)"
-    },
-    {
-      "id": "jobs-guarantee-gb-rollout",
-      "date": "2026-11-23",
-      "title": "Jobs Guarantee rolls out across Great Britain",
-      "category": "policy",
-      "rag": "a",
-      "status": "published",
-      "why": "A fully funded six-month job for 18-24 year olds on Universal Credit and looking for work after 18 months out of work, falling to 12 months from April 2027.",
-      "source": {
-        "name": "DWP, Jobs Guarantee, updated 23 November 2026",
-        "url": "https://www.gov.uk/government/publications/jobs-guarantee"
-      },
-      "verified": "2026-11-30",
-      "first_logged": "economic-update-2026-11"
-    },
-    {
-      "id": "jobs-guarantee-national",
-      "date": "2026-11-23",
-      "title": "Job guarantee rolls out across Great Britain for 18 to 24 year olds on Universal Credit",
-      "category": "policy",
-      "rag": "r",
-      "status": "published",
-      "why": "Funded six-month jobs for young people across 25 areas of Great Britain. DWP's preferred partner for the North East and Tees Valley is Ingeus UK Ltd, subject to the grant funding agreement. The 18 to 24 claimant count is where Gateshead is most exposed.",
-      "source": {
-        "name": "DWP, Jobs Guarantee, updated 23 November 2026",
-        "url": "https://www.gov.uk/government/publications/jobs-guarantee"
-      },
-      "verified": "2026-11-30",
-      "action": "Size both eligible Gateshead cohorts and find out when the North East partner starts taking referrals",
-      "first_logged": "whats-new-2026-09-21"
-    },
-    {
-      "id": "pmi-uk-flash-pmi-2026-11-23",
-      "date": "2026-11-23",
-      "time": "09:30",
-      "title": "UK Flash PMI",
-      "category": "survey",
-      "rag": "g",
-      "status": "published",
-      "why": "Early read on November activity, the first after the Budget.",
-      "source": {
-        "name": "S&P Global, PMI release calendar",
-        "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en"
-      },
-      "verified": "2026-11-09",
-      "first_logged": "horizon scan"
-    },
-    {
-      "id": "ifg-devolab-health-inactivity",
-      "date": "2026-11-23",
-      "time": "13:30",
-      "title": "Institute for Government event on how mayors can tackle health-related inactivity",
-      "category": "policy",
-      "rag": "g",
-      "status": "published",
-      "why": "Case studies from three mayoral authorities, with a policy briefing to follow. Relevant to Gateshead's inactivity position.",
-      "source": {
-        "name": "Institute for Government, IfG DevoLab #7: How can mayors help to tackle health-related inactivity?",
-        "url": "https://www.instituteforgovernment.org.uk/event/devolab-7-health-related-inactivity"
-      },
-      "verified": "2026-11-09",
-      "first_logged": "whats-new-2026-11-09"
-    },
-    {
-      "id": "bill-4035-21297",
-      "date": "2026-11-24",
-      "title": "Commons consideration of Lords amendments of the Cyber Security and Resilience (Network and Information Systems) Bill",
-      "category": "bill",
-      "rag": "a",
-      "status": "published",
-      "why": "Flagged Digital. A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities. Documents published: yes (185) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 105 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Cyber Security and Resilience (Network and Information Systems) Bill stages",
-        "url": "https://bills.parliament.uk/bills/4035/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons programme motion",
-      "bill_documents": "Yes (185)"
-    },
-    {
-      "id": "bill-4035-21354",
-      "date": "2026-11-24",
-      "title": "Commons programme motion of the Cyber Security and Resilience (Network and Information Systems) Bill",
-      "category": "bill",
-      "rag": "a",
-      "status": "published",
-      "why": "Flagged Digital. A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities. Documents published: yes (185) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 105 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Cyber Security and Resilience (Network and Information Systems) Bill stages",
-        "url": "https://bills.parliament.uk/bills/4035/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons programme motion",
-      "bill_documents": "Yes (185)"
-    },
-    {
-      "id": "bill-4065-21289",
-      "date": "2026-11-24",
-      "title": "Commons consideration of Lords amendments of the Armed Forces Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to continue the Armed Forces Act 2006; to amend that Act and other enactments relating to the armed forces; to make provision about the reserve forces; to make provision about visiting forces; to make provision about the Ministry of Defence Police; to make provision about the defence functions of the Oil and Pipelines Agency; to make provision about the protection of military remains; and for connected purposes. Documents published: yes (117) (Bill text, Explanatory Notes, Library briefing, Delegated Powers Memorandum, Committee report, 85 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Armed Forces Bill stages",
-        "url": "https://bills.parliament.uk/bills/4065/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons programme motion",
-      "bill_documents": "Yes (117)"
-    },
-    {
-      "id": "bill-4065-21353",
-      "date": "2026-11-24",
-      "title": "Commons programme motion of the Armed Forces Bill",
-      "category": "bill",
-      "rag": "g",
-      "status": "published",
-      "why": "Government bill with no advisor flag. A Bill to continue the Armed Forces Act 2006; to amend that Act and other enactments relating to the armed forces; to make provision about the reserve forces; to make provision about visiting forces; to make provision about the Ministry of Defence Police; to make provision about the defence functions of the Oil and Pipelines Agency; to make provision about the protection of military remains; and for connected purposes. Documents published: yes (117) (Bill text, Explanatory Notes, Library briefing, Delegated Powers Memorandum, Committee report, 85 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Armed Forces Bill stages",
-        "url": "https://bills.parliament.uk/bills/4065/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons programme motion",
-      "bill_documents": "Yes (117)"
-    },
-    {
-      "id": "bill-4305-21287",
-      "date": "2026-11-24",
-      "title": "Commons committee stage of the Building Safety (Remediation of Unsafe Cladding etc) Bill",
-      "category": "bill",
-      "rag": "a",
-      "status": "published",
-      "why": "Flagged Local. A Bill to make provision about fire safety in buildings containing multiple dwellings, including provision for the assessment and remediation of external walls that give rise to risks from fire, and the mitigation of such risks, in taller buildings; to make provision for the obtaining and recording of information about buildings containing residential accommodation; to make provision about liabilities in connection with unsafe construction products; and to make other provision in connection with the safety and management of residential buildings. This stage has 2 sittings scheduled, the last on 2026-11-26. Documents published: yes (59) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Written evidence, 24 other).",
-      "source": {
-        "name": "UK Parliament, Bills site, Building Safety (Remediation of Unsafe Cladding etc) Bill stages",
-        "url": "https://bills.parliament.uk/bills/4305/stages"
-      },
-      "verified": "2026-11-23",
-      "bill_stage_now": "Commons committee stage",
-      "bill_documents": "Yes (59)"
-    },
-    {
-      "id": "ons-regionalandsubregionallabourproductivityuk2024",
-      "date": "2026-11-24",
-      "title": "Regional and subregional labour productivity, 2024",
-      "category": "data",
-      "rag": "r",
-      "status": "published",
-      "why": "Gateshead's GVA per hour and per filled job for 2024, on the current method. Postponed from 5 November for a seasonal adjustment review of the new headline productivity measures, and still before the December LEA data freeze.",
-      "source": {
-        "name": "ONS release calendar",
-        "url": "https://www.ons.gov.uk/releases/regionalandsubregionallabourproductivityuk2024"
-      },
-      "verified": "2026-11-30",
-      "time": "09:30",
-      "action": "Re-run the productivity analysis on the day"
-    },
     {
       "id": "bill-4290-21253",
       "date": "2026-11-26",
@@ -788,7 +420,7 @@
       "title": "Commons committee stage of the Financial Services and Markets Bill [HL]",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Government bill with no advisor flag. A Bill to make provision about the regulation of financial services and markets; and for connected purposes. Documents published: yes (128) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 79 other).",
       "source": {
         "name": "UK Parliament, Bills site, Financial Services and Markets Bill [HL] stages",
@@ -804,7 +436,7 @@
       "title": "Commons second reading of the Energy Independence Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local. A Bill to Make provision about the regulation of the energy sector; about energy schemes; about heat networks; about the Independent System Operator and Planner; about the North Sea Transition Authority and activities relating to petroleum; about the Mining Remediation Authority and coal-mining operations; about hydrogen power; about employment rights for offshore workers; about the energy efficiency of properties in the private rented sector; about radioactive waste; about fees relating to the assessment and certification of fuels and fireplaces; and for connected purposes. Documents published: yes (35) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Energy Independence Bill stages",
@@ -820,7 +452,7 @@
       "title": "Commons money resolution of the Energy Independence Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local. A Bill to Make provision about the regulation of the energy sector; about energy schemes; about heat networks; about the Independent System Operator and Planner; about the North Sea Transition Authority and activities relating to petroleum; about the Mining Remediation Authority and coal-mining operations; about hydrogen power; about employment rights for offshore workers; about the energy efficiency of properties in the private rented sector; about radioactive waste; about fees relating to the assessment and certification of fuels and fireplaces; and for connected purposes. Documents published: yes (35) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Energy Independence Bill stages",
@@ -836,7 +468,7 @@
       "title": "Commons ways and Means resolution of the Energy Independence Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local. A Bill to Make provision about the regulation of the energy sector; about energy schemes; about heat networks; about the Independent System Operator and Planner; about the North Sea Transition Authority and activities relating to petroleum; about the Mining Remediation Authority and coal-mining operations; about hydrogen power; about employment rights for offshore workers; about the energy efficiency of properties in the private rented sector; about radioactive waste; about fees relating to the assessment and certification of fuels and fireplaces; and for connected purposes. Documents published: yes (35) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Energy Independence Bill stages",
@@ -852,7 +484,7 @@
       "title": "Commons programme motion of the Energy Independence Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local. A Bill to Make provision about the regulation of the energy sector; about energy schemes; about heat networks; about the Independent System Operator and Planner; about the North Sea Transition Authority and activities relating to petroleum; about the Mining Remediation Authority and coal-mining operations; about hydrogen power; about employment rights for offshore workers; about the energy efficiency of properties in the private rented sector; about radioactive waste; about fees relating to the assessment and certification of fuels and fireplaces; and for connected purposes. Documents published: yes (35) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Energy Independence Bill stages",
@@ -868,7 +500,7 @@
       "title": "Commons carry-over motion of the Energy Independence Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local. A Bill to Make provision about the regulation of the energy sector; about energy schemes; about heat networks; about the Independent System Operator and Planner; about the North Sea Transition Authority and activities relating to petroleum; about the Mining Remediation Authority and coal-mining operations; about hydrogen power; about employment rights for offshore workers; about the energy efficiency of properties in the private rented sector; about radioactive waste; about fees relating to the assessment and certification of fuels and fireplaces; and for connected purposes. Documents published: yes (35) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Energy Independence Bill stages",
@@ -884,7 +516,7 @@
       "title": "Commons committee stage of the Visitor Levy (England) Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local, Visitor. A Bill to Make provision for and in connection with the imposition, by strategic authorities, of a new local tax in respect of stays in residential accommodation. This stage has 3 sittings scheduled, the last on 2026-12-10. Documents published: yes (53) (Bill text, Explanatory Notes, Library briefing, Delegated Powers Memorandum, Written evidence, 9 other).",
       "source": {
         "name": "UK Parliament, Bills site, Visitor Levy (England) Bill stages",
@@ -917,7 +549,7 @@
       "title": "Commons second reading of the Domestic Abuse Protection Orders (Amendment) Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Private members' (ballot) bill with no advisor flag. A Bill to make provision about domestic abuse protection orders; and for connected purposes. Documents published: yes (6) (Bill text, Explanatory Notes).",
       "source": {
         "name": "UK Parliament, Bills site, Domestic Abuse Protection Orders (Amendment) Bill stages",
@@ -930,7 +562,7 @@
     },
     {
       "id": "bill-4168-20865",
-      "date": "2026-12-04",
+      "date": "2027-02-05",
       "title": "Commons second reading of the Fireworks Bill",
       "category": "bill",
       "rag": "g",
@@ -940,7 +572,7 @@
         "name": "UK Parliament, Bills site, Fireworks Bill stages",
         "url": "https://bills.parliament.uk/bills/4168/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -951,7 +583,7 @@
       "title": "Commons second reading of the Relationships and Sex Education (Further Education Sector) Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Private members' (ballot) bill with no advisor flag. A Bill to make provision about relationships and sex education in the further education sector. Documents published: yes (6) (Bill text, Explanatory Notes).",
       "source": {
         "name": "UK Parliament, Bills site, Relationships and Sex Education (Further Education Sector) Bill stages",
@@ -964,7 +596,7 @@
     },
     {
       "id": "bill-4179-20890",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Work Experience (Schools) Bill",
       "category": "bill",
       "rag": "g",
@@ -974,7 +606,7 @@
         "name": "UK Parliament, Bills site, Work Experience (Schools) Bill stages",
         "url": "https://bills.parliament.uk/bills/4179/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (6)",
       "routine": true
@@ -985,7 +617,7 @@
       "title": "Commons second reading of the Heritage Trees Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Private members' (presentation) bill with no advisor flag. A Bill to make provision about the protection and stewardship of heritage trees in England; and for connected purposes. Documents published: yes (4) (Bill text).",
       "source": {
         "name": "UK Parliament, Bills site, Heritage Trees Bill stages",
@@ -998,7 +630,7 @@
     },
     {
       "id": "bill-4201-20938",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Non-Domestic Rating (Retail, Hospitality and Leisure) Bill",
       "category": "bill",
       "rag": "a",
@@ -1008,13 +640,13 @@
         "name": "UK Parliament, Bills site, Non-Domestic Rating (Retail, Hospitality and Leisure) Bill stages",
         "url": "https://bills.parliament.uk/bills/4201/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)"
     },
     {
       "id": "bill-4202-20940",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the National Police Chiefs' Council (Guidance) Bill",
       "category": "bill",
       "rag": "g",
@@ -1024,14 +656,14 @@
         "name": "UK Parliament, Bills site, National Police Chiefs' Council (Guidance) Bill stages",
         "url": "https://bills.parliament.uk/bills/4202/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
     },
     {
       "id": "bill-4208-20950",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Employment Bill",
       "category": "bill",
       "rag": "a",
@@ -1041,13 +673,13 @@
         "name": "UK Parliament, Bills site, Employment Bill stages",
         "url": "https://bills.parliament.uk/bills/4208/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)"
     },
     {
       "id": "bill-4229-20995",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Domestic Energy (Value Added Tax) Bill",
       "category": "bill",
       "rag": "g",
@@ -1057,14 +689,14 @@
         "name": "UK Parliament, Bills site, Domestic Energy (Value Added Tax) Bill stages",
         "url": "https://bills.parliament.uk/bills/4229/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
     },
     {
       "id": "bill-4230-20997",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Exemption from Value Added Tax (Listed Places of Worship) Bill",
       "category": "bill",
       "rag": "g",
@@ -1074,7 +706,7 @@
         "name": "UK Parliament, Bills site, Exemption from Value Added Tax (Listed Places of Worship) Bill stages",
         "url": "https://bills.parliament.uk/bills/4230/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -1085,7 +717,7 @@
       "title": "Commons second reading of the Water Regulation Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Private members' (presentation) bill with no advisor flag. A Bill to require the Secretary of State to undertake a review of the circumstances in which a special administration order may be made in respect of a water company; to make provision about the content and application of special administration orders; to make provision for the mutualisation of a water company in respect of which a special administration order has been made; to abolish the Water Services Regulation Authority; to establish a Clean Water Authority and to make provision about its powers and duties; to make provision about the collection and publication by water companies of data relating to volume flow; to require water companies to offer a social tariff; and for connected purposes. Documents published: none yet.",
       "source": {
         "name": "UK Parliament, Bills site, Water Regulation Bill stages",
@@ -1102,7 +734,7 @@
       "title": "Commons second reading of the Public Procurement (British Goods and Services) Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Local. A Bill to make provision about public procurement in respect of British goods and services in relation to social value and contract award notices; and for connected purposes. Documents published: yes (4) (Bill text).",
       "source": {
         "name": "UK Parliament, Bills site, Public Procurement (British Goods and Services) Bill stages",
@@ -1114,7 +746,7 @@
     },
     {
       "id": "bill-4271-21117",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Sale and Supply of Glue Traps (Prohibition) Bill",
       "category": "bill",
       "rag": "g",
@@ -1124,14 +756,14 @@
         "name": "UK Parliament, Bills site, Sale and Supply of Glue Traps (Prohibition) Bill stages",
         "url": "https://bills.parliament.uk/bills/4271/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
     },
     {
       "id": "bill-4294-21197",
-      "date": "2026-12-04",
+      "date": "2027-03-19",
       "title": "Commons second reading of the Utilities and Services Bill",
       "category": "bill",
       "rag": "g",
@@ -1141,14 +773,14 @@
         "name": "UK Parliament, Bills site, Utilities and Services Bill stages",
         "url": "https://bills.parliament.uk/bills/4294/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (6)",
       "routine": true
     },
     {
       "id": "bill-4332-21344",
-      "date": "2026-12-04",
+      "date": "2027-01-15",
       "title": "Commons second reading of the Powers of Attorney Bill",
       "category": "bill",
       "rag": "g",
@@ -1158,7 +790,7 @@
         "name": "UK Parliament, Bills site, Powers of Attorney Bill stages",
         "url": "https://bills.parliament.uk/bills/4332/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (6)",
       "routine": true
@@ -1170,7 +802,7 @@
       "title": "UK Construction PMI",
       "category": "survey",
       "rag": "g",
-      "status": "confirmed",
+      "status": "published",
       "why": "National construction activity for November.",
       "source": {
         "name": "S&P Global, PMI release calendar",
@@ -1186,7 +818,7 @@
       "title": "Lords report stage of the Public Office (Accountability) Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Government bill with no advisor flag. A Bill to Impose a duty on public authorities and public officials to act with candour, transparency and frankness; to make provision for the enforcement of that duty in their dealings with inquiries and investigations; to require public authorities to promote and take steps to maintain ethical conduct within all parts of the authority; to create an offence in relation to public authorities and public officials who mislead the public; to create further offences in relation to the misconduct of persons who hold public office and to abolish the common law offence of misconduct in public office; to make provision enabling persons to participate at inquiries and investigations where the conduct of public authorities may be in issue; and for connected purposes. Documents published: yes (165) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 116 other).",
       "source": {
         "name": "UK Parliament, Bills site, Public Office (Accountability) Bill stages",
@@ -1202,7 +834,7 @@
       "title": "Lords consideration of Commons amendments and / or reasons of the Cyber Security and Resilience (Network and Information Systems) Bill",
       "category": "bill",
       "rag": "a",
-      "status": "provisional",
+      "status": "published",
       "why": "Flagged Digital. A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities. Documents published: yes (194) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 112 other).",
       "source": {
         "name": "UK Parliament, Bills site, Cyber Security and Resilience (Network and Information Systems) Bill stages",
@@ -1218,7 +850,7 @@
       "title": "Lords third reading of the Courts and Tribunals Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Government bill with no advisor flag. A Bill to Make provision in relation to criminal courts in England and Wales; to make provision about the leadership of tribunals; to amend section 1 of the Children Act 1989 to remove the presumption relating to the involvement of parents in the life of a child; and for connected purposes. Documents published: yes (143) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 72 other).",
       "source": {
         "name": "UK Parliament, Bills site, Courts and Tribunals Bill stages",
@@ -1234,7 +866,7 @@
       "title": "Commons second reading of the European Partnership Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Government bill with no advisor flag. A Bill to Make provision about the implementation of treaties with the European Union; about the implementation of other treaties with countries or territories outside the United Kingdom, or the European Free Trade Association, that reflect or relate to treaties with the European Union; and for connected purposes. Documents published: yes (9) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum).",
       "source": {
         "name": "UK Parliament, Bills site, European Partnership Bill stages",
@@ -1251,7 +883,7 @@
       "title": "KPMG and REC UK Report on Jobs, with the North regional report",
       "category": "survey",
       "rag": "a",
-      "status": "confirmed",
+      "status": "published",
       "why": "Hiring and pay in the North of England, for the December economic read.",
       "source": {
         "name": "S&P Global, PMI release calendar",
@@ -1266,7 +898,7 @@
       "title": "Lords report stage of the Railways Bill",
       "category": "bill",
       "rag": "g",
-      "status": "provisional",
+      "status": "published",
       "why": "Government bill with no advisor flag. A Bill to make provision about railways and railway services; and for connected purposes. Documents published: yes (254) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 188 other).",
       "source": {
         "name": "UK Parliament, Bills site, Railways Bill stages",
@@ -1278,19 +910,19 @@
     },
     {
       "id": "bill-4124-21233",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "title": "Lords committee stage of the Health Bill",
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Government bill with no advisor flag. A Bill to make provision about health and social care. This stage has 2 sittings scheduled, the last on 2026-12-15. Documents published: yes (273) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 94 other).",
+      "why": "Government bill with no advisor flag. A Bill to make provision about health and social care. Documents published: yes (275) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 96 other).",
       "source": {
         "name": "UK Parliament, Bills site, Health Bill stages",
         "url": "https://bills.parliament.uk/bills/4124/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords committee stage",
-      "bill_documents": "Yes (273)"
+      "bill_documents": "Yes (275)"
     },
     {
       "id": "planning-fees-dec-2026",
@@ -1298,7 +930,7 @@
       "title": "Planning application fees rise, with a new flat fee of £310 for some prior approvals",
       "category": "policy",
       "rag": "g",
-      "status": "confirmed",
+      "status": "published",
       "why": "Higher fees for developers and businesses applying for planning permission in Gateshead, paid to the council's planning service.",
       "source": {
         "name": "MHCLG, Planning fees: national increases from 8 December 2026, 10 November 2026",
@@ -1314,7 +946,7 @@
       "title": "Affordable housing supply in England, 2025 to 2026",
       "category": "data",
       "rag": "a",
-      "status": "confirmed",
+      "status": "published",
       "why": "Gross additional affordable homes by council, with the Local Authority Housing Statistics published alongside.",
       "source": {
         "name": "MHCLG, Affordable Housing Supply in England: 2025 to 2026, release announcement",
@@ -1330,14 +962,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Government bill with no advisor flag. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections, referendums and recall petitions; to make provision about election agents’ addresses; to make provision about political expenditure and political donations; to make provision about information to be included in electronic campaigning material; to make provision about offences and civil sanctions in connection with elections, referendums and recall petitions and with donations and expenditure for political purposes; to repeal provision about the designation of a strategy and policy statement for the Electoral Commission; to make provision about the disclosure of information by the Electoral Commission; to make provision about the disqualification of offenders for holding elective offices, and their sentencing, where offences are aggravated by hostility towards persons involved in elections, referendums or recall petitions or holders of such offices; and for connected purposes. This stage has 3 sittings scheduled, the last on 2026-12-16. Documents published: yes (261) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 175 other).",
+      "why": "Government bill with no advisor flag. Make provision extending the right to vote to 16 and 17 year olds; to make provision about the registration of voters; to make provision about the administration and conduct of elections, referendums and recall petitions; to make provision about election agents’ addresses; to make provision about political expenditure and political donations; to make provision about information to be included in electronic campaigning material; to make provision about offences and civil sanctions in connection with elections, referendums and recall petitions and with donations and expenditure for political purposes; to repeal provision about the designation of a strategy and policy statement for the Electoral Commission; to make provision about the disclosure of information by the Electoral Commission; to make provision about the disqualification of offenders for holding elective offices, and their sentencing, where offences are aggravated by hostility towards persons involved in elections, referendums or recall petitions or holders of such offices; and for connected purposes. This stage has 3 sittings scheduled, the last on 2026-12-16. Documents published: yes (263) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 177 other).",
       "source": {
         "name": "UK Parliament, Bills site, Representation of the People Bill stages",
         "url": "https://bills.parliament.uk/bills/4080/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords committee stage",
-      "bill_documents": "Yes (261)"
+      "bill_documents": "Yes (263)"
     },
     {
       "id": "pmi-natwest-uk-regional-growth-tracker-2026-12-09",
@@ -1346,13 +978,13 @@
       "title": "NatWest UK Regional Growth Tracker",
       "category": "survey",
       "rag": "a",
-      "status": "confirmed",
+      "status": "published",
       "why": "North East business activity for November, the earliest regional read.",
       "source": {
         "name": "S&P Global, PMI release calendar",
         "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "first_logged": "horizon scan"
     },
     {
@@ -1383,12 +1015,12 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/theuktourismsatelliteaccountuktsa2024"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
       "id": "ons-trendsinukbusinessdynamismandproductivity2026",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "title": "Trends in UK business dynamism and productivity",
       "category": "data",
       "rag": "g",
@@ -1398,7 +1030,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/trendsinukbusinessdynamismandproductivity2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -1492,7 +1124,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/lifeexpectancyforlocalareasoftheukbetween2001to2003and2023to2025"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -1555,7 +1187,7 @@
         "name": "UK Parliament, Bills site, Youth Justice Board for England and Wales (Restoration of Powers and Responsibilities) Bill [HL] stages",
         "url": "https://bills.parliament.uk/bills/4145/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords third reading",
       "bill_documents": "Yes (3)",
       "routine": true
@@ -1572,7 +1204,7 @@
         "name": "UK Parliament, Bills site, Regulated Professions (Freedom of Speech) Bill [HL] stages",
         "url": "https://bills.parliament.uk/bills/4148/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords second reading",
       "bill_documents": "Yes (3)",
       "routine": true
@@ -1584,14 +1216,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Private members' (Lords) bill with no advisor flag. A bill to make provision to ensure the mental health needs of individuals sentenced to detention and imprisonment for public protection are met; and for connected purposes. Documents published: yes (2) (Committee report, 1 other).",
+      "why": "Private members' (Lords) bill with no advisor flag. A bill to make provision to ensure the mental health needs of individuals sentenced to detention and imprisonment for public protection are met; and for connected purposes. Documents published: yes (3) (Library briefing, Committee report, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Mental Health Support (Sentence of Detention and Imprisonment for Public Protection) Bill [HL] stages",
         "url": "https://bills.parliament.uk/bills/4149/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords second reading",
-      "bill_documents": "Yes (2)",
+      "bill_documents": "Yes (3)",
       "routine": true
     },
     {
@@ -1601,14 +1233,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Private members' (Lords) bill with no advisor flag. A Bill to reform the assessment process for health-related and disability benefits in England and Wales, including the minimum age at which applicants can be assessed and the nature of assessment appointments; and for connected purposes. Documents published: yes (2) (Bill text, Committee report).",
+      "why": "Private members' (Lords) bill with no advisor flag. A Bill to reform the assessment process for health-related and disability benefits in England and Wales, including the minimum age at which applicants can be assessed and the nature of assessment appointments; and for connected purposes. Documents published: yes (3) (Bill text, Library briefing, Committee report).",
       "source": {
         "name": "UK Parliament, Bills site, Health and Disability Benefits Reform Bill [HL] stages",
         "url": "https://bills.parliament.uk/bills/4150/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords second reading",
-      "bill_documents": "Yes (2)",
+      "bill_documents": "Yes (3)",
       "routine": true
     },
     {
@@ -1623,7 +1255,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -1649,14 +1281,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Government bill with no advisor flag. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a special administration regime for holders of licences; about the collection and enforcement of tolls charged under other Acts; and for connected purposes. Documents published: yes (40) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Written evidence, 19 other).",
+      "why": "Government bill with no advisor flag. A Bill to Make provision for licences authorising the charging of tolls in return for securing works on trunk roads in England; about the functions of holders of licences; about enforcement; for a special administration regime for holders of licences; about the collection and enforcement of tolls charged under other Acts; and for connected purposes. Documents published: yes (43) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Written evidence, 22 other).",
       "source": {
         "name": "UK Parliament, Bills site, Highways (Financing) Bill stages",
         "url": "https://bills.parliament.uk/bills/4290/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons report stage",
-      "bill_documents": "Yes (40)"
+      "bill_documents": "Yes (43)"
     },
     {
       "id": "hsra-fund-opens",
@@ -1687,7 +1319,7 @@
         "name": "BIST, British Industrial Competitiveness Scheme, guidance for applicants, updated 30 November 2026 (closing date), and press release of 1 October 2026 (scheme details)",
         "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-business-guidance/british-industrial-competitiveness-scheme-guidance-for-applicants"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "first_logged": "whats-new-2026-10-02",
       "time": "23:59"
     },
@@ -1714,14 +1346,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Private members' (Lords) bill with no advisor flag. A Bill to require large companies to appoint a named director responsible for compliance with statutory waste duty of care obligations; to make such companies financially responsible for the clean-up and clearance of waste they have generated or controlled where that waste is mismanaged and the duty of care has not been discharged; and for connected purposes. Documents published: yes (3) (Bill text, Library briefing, Committee report).",
+      "why": "Private members' (Lords) bill with no advisor flag. A Bill to require large companies to appoint a named director responsible for compliance with statutory waste duty of care obligations; to make such companies financially responsible for the clean-up and clearance of waste they have generated or controlled where that waste is mismanaged and the duty of care has not been discharged; and for connected purposes. Documents published: yes (4) (Bill text, Library briefing, Committee report, 1 other).",
       "source": {
         "name": "UK Parliament, Bills site, Corporate Waste Responsibility Bill [HL] stages",
         "url": "https://bills.parliament.uk/bills/4136/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords committee stage",
-      "bill_documents": "Yes (3)",
+      "bill_documents": "Yes (4)",
       "routine": true
     },
     {
@@ -1736,7 +1368,7 @@
         "name": "UK Parliament, Bills site, Commonhold and Leasehold Reform Bill stages",
         "url": "https://bills.parliament.uk/bills/4331/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (17)"
     },
@@ -1767,7 +1399,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/uklabourmarketdecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -1782,7 +1414,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/internationaltradeinuknationsregionsandcities2024"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -1792,14 +1424,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Government bill with no advisor flag. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air traffic and air navigation services and airport slots and schedules; to confer power on the Civil Aviation Authority to make rules; to make provision about aviation offences; and for connected purposes. Documents published: yes (96) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 45 other).",
+      "why": "Government bill with no advisor flag. A Bill to make provision for the protection of purchasers and users of air transport and airport services; to make provision about airspace change, air traffic and air navigation services and airport slots and schedules; to confer power on the Civil Aviation Authority to make rules; to make provision about aviation offences; and for connected purposes. Documents published: yes (100) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 49 other).",
       "source": {
         "name": "UK Parliament, Bills site, Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL] stages",
         "url": "https://bills.parliament.uk/bills/4125/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons report stage",
-      "bill_documents": "Yes (96)"
+      "bill_documents": "Yes (100)"
     },
     {
       "id": "ons-consumerpriceinflationuknovember2026",
@@ -1813,7 +1445,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -1829,7 +1461,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/businessregisterandemploymentsurveybresrevisedresults2024fortheuk"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -1844,7 +1476,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukdecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30",
       "routine": true
     },
@@ -1924,7 +1556,7 @@
         "name": "UK Parliament, Bills site, Arup Employee Trust Bill stages",
         "url": "https://bills.parliament.uk/bills/4339/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "examination for compliance with Standing Orders",
       "bill_documents": "Yes (1)",
       "routine": true
@@ -1956,7 +1588,7 @@
         "name": "Bank of England, Monetary Policy Summary and minutes, November 2026 (next due 17 December 2026)",
         "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
       },
-      "verified": "2026-12-03"
+      "verified": "2026-12-09"
     },
     {
       "id": "national-survey-of-businesses-wave-2",
@@ -2094,7 +1726,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -2419,14 +2051,14 @@
       "category": "bill",
       "rag": "g",
       "status": "provisional",
-      "why": "Government bill with no advisor flag. A Bill to Make provision about immigration, asylum and modern slavery; and for connected purposes. Documents published: yes (150) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Written evidence, 55 other).",
+      "why": "Government bill with no advisor flag. A Bill to Make provision about immigration, asylum and modern slavery; and for connected purposes. Documents published: yes (154) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Written evidence, 58 other).",
       "source": {
         "name": "UK Parliament, Bills site, Immigration and Asylum Bill stages",
         "url": "https://bills.parliament.uk/bills/4254/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Lords second reading",
-      "bill_documents": "Yes (150)"
+      "bill_documents": "Yes (154)"
     },
     {
       "id": "crichel-down-consultation",
@@ -2521,22 +2153,6 @@
       "first_logged": "whats-new-2026-10-19"
     },
     {
-      "id": "consult-council-land-consents",
-      "date": "2027-01-08",
-      "time": "23:59",
-      "title": "Consultation closes on updating general consents on council land",
-      "category": "consultation",
-      "rag": "g",
-      "status": "confirmed",
-      "why": "Would let councils dispose of land more flexibly to build social homes. Property colleagues may want to respond.",
-      "source": {
-        "name": "MHCLG, Updating general consents on council land",
-        "url": "https://www.gov.uk/government/consultations/updating-general-consents-on-council-land"
-      },
-      "verified": "2026-12-03",
-      "first_logged": "whats-new-2026-11-30"
-    },
-    {
       "id": "lle-loan-payments-cfe",
       "date": "2027-01-11",
       "time": "23:59",
@@ -2611,7 +2227,7 @@
         "name": "UK Parliament, Bills site, Heritage Public Houses Bill stages",
         "url": "https://bills.parliament.uk/bills/4159/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)"
     },
@@ -2627,7 +2243,7 @@
         "name": "UK Parliament, Bills site, First Cousins (Prohibited Relationships) Bill stages",
         "url": "https://bills.parliament.uk/bills/4162/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2644,7 +2260,7 @@
         "name": "UK Parliament, Bills site, Northern Ireland Troubles (Criminal Investigations etc) Bill stages",
         "url": "https://bills.parliament.uk/bills/4167/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -2661,7 +2277,7 @@
         "name": "UK Parliament, Bills site, Automated Online Software (Access and Transparency) Bill stages",
         "url": "https://bills.parliament.uk/bills/4170/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (6)"
     },
@@ -2677,7 +2293,7 @@
         "name": "UK Parliament, Bills site, Planning (Solar Power Generation) Bill stages",
         "url": "https://bills.parliament.uk/bills/4173/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -2693,7 +2309,7 @@
         "name": "UK Parliament, Bills site, Battery Energy Storage (Planning and Regulation) Bill stages",
         "url": "https://bills.parliament.uk/bills/4185/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -2709,7 +2325,7 @@
         "name": "UK Parliament, Bills site, Multi-Storey Car Parks (Safety) Bill stages",
         "url": "https://bills.parliament.uk/bills/4186/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -2726,7 +2342,7 @@
         "name": "UK Parliament, Bills site, Pets (Microchips) Bill stages",
         "url": "https://bills.parliament.uk/bills/4191/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2743,7 +2359,7 @@
         "name": "UK Parliament, Bills site, Ponds (Permitted Development) Bill stages",
         "url": "https://bills.parliament.uk/bills/4198/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -2760,7 +2376,7 @@
         "name": "UK Parliament, Bills site, Vaccine Damage Payment Scheme (UK Covid-19 Inquiry) Bill stages",
         "url": "https://bills.parliament.uk/bills/4203/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2777,7 +2393,7 @@
         "name": "UK Parliament, Bills site, Climate Change Act 2008 (Repeal) Bill stages",
         "url": "https://bills.parliament.uk/bills/4204/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2794,7 +2410,7 @@
         "name": "UK Parliament, Bills site, Covid-19 Vaccine Damage Bill stages",
         "url": "https://bills.parliament.uk/bills/4226/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2811,7 +2427,7 @@
         "name": "UK Parliament, Bills site, Exemption from Value Added Tax (Public Electric Vehicle Charging Points) Bill stages",
         "url": "https://bills.parliament.uk/bills/4231/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2828,7 +2444,7 @@
         "name": "UK Parliament, Bills site, Green Belt (Protection) Bill stages",
         "url": "https://bills.parliament.uk/bills/4232/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -2844,7 +2460,7 @@
         "name": "UK Parliament, Bills site, European Convention on Human Rights (Notification of Withdrawal) Bill stages",
         "url": "https://bills.parliament.uk/bills/4242/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -2861,7 +2477,7 @@
         "name": "UK Parliament, Bills site, Reciprocal Cross-Border Public Services Bill stages",
         "url": "https://bills.parliament.uk/bills/4249/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -2877,7 +2493,7 @@
         "name": "UK Parliament, Bills site, Fur (Import and Sale) Bill stages",
         "url": "https://bills.parliament.uk/bills/4250/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2894,7 +2510,7 @@
         "name": "UK Parliament, Bills site, Domestic Abuse (Pets etc) Bill stages",
         "url": "https://bills.parliament.uk/bills/4251/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2911,7 +2527,7 @@
         "name": "UK Parliament, Bills site, General Medical Council (Fitness to Practise) Rules (Amendment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4272/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2928,7 +2544,7 @@
         "name": "UK Parliament, Bills site, Access to Elected Office Fund (Report) Bill stages",
         "url": "https://bills.parliament.uk/bills/4273/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2945,7 +2561,7 @@
         "name": "UK Parliament, Bills site, Street Works (Penalties for Utility Companies) Bill Bill stages",
         "url": "https://bills.parliament.uk/bills/4274/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2962,7 +2578,7 @@
         "name": "UK Parliament, Bills site, Chalk Streams (Sewerage Investment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4275/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2979,7 +2595,7 @@
         "name": "UK Parliament, Bills site, Vehicle Emissions Trading Schemes Order 2023 (Revocation) Bill stages",
         "url": "https://bills.parliament.uk/bills/4281/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -2996,7 +2612,7 @@
         "name": "UK Parliament, Bills site, Student Finance (Review) Bill stages",
         "url": "https://bills.parliament.uk/bills/4300/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3013,7 +2629,7 @@
         "name": "UK Parliament, Bills site, Multi-Academy Trusts (Governance) Bill stages",
         "url": "https://bills.parliament.uk/bills/4314/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3030,7 +2646,7 @@
         "name": "UK Parliament, Bills site, Animal Shelters (Licensing) Bill stages",
         "url": "https://bills.parliament.uk/bills/4317/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3047,7 +2663,7 @@
         "name": "UK Parliament, Bills site, Submarine Recycling Strategy Bill stages",
         "url": "https://bills.parliament.uk/bills/4318/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3064,7 +2680,7 @@
         "name": "UK Parliament, Bills site, Food Labelling (Halal and Kosher Meat) Bill stages",
         "url": "https://bills.parliament.uk/bills/4321/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3081,7 +2697,7 @@
         "name": "UK Parliament, Bills site, Images (Non-consensual Recording and Distribution) Bill stages",
         "url": "https://bills.parliament.uk/bills/4328/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3098,7 +2714,7 @@
         "name": "UK Parliament, Bills site, Safety of Nurseries (CCTV) Bill stages",
         "url": "https://bills.parliament.uk/bills/4330/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3114,7 +2730,7 @@
         "name": "UK Parliament, Bills site, Park Homes Bill stages",
         "url": "https://bills.parliament.uk/bills/4334/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3130,7 +2746,7 @@
         "name": "UK Parliament, Bills site, Funeral Directors etc (Register) Bill stages",
         "url": "https://bills.parliament.uk/bills/4336/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3147,7 +2763,7 @@
         "name": "UK Parliament, Bills site, Heathrow Airport (Third Runway) Bill stages",
         "url": "https://bills.parliament.uk/bills/4341/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3229,7 +2845,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateuknovember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -3260,7 +2876,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/uklabourmarketjanuary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -3275,7 +2891,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukdecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -3291,7 +2907,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukjanuary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "routine": true,
       "time": "09:30"
     },
@@ -3371,7 +2987,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/estimatesofgreenjobsukseptember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "date_label": "January 2027"
     },
     {
@@ -3386,7 +3002,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukdecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -3465,7 +3081,7 @@
         "name": "UK Parliament, Bills site, Group-based Child Sexual Offences (Mandatory Life Sentences) Bill stages",
         "url": "https://bills.parliament.uk/bills/4169/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3482,7 +3098,7 @@
         "name": "UK Parliament, Bills site, Environmental Impact Assessment (Downstream Emissions) Bill stages",
         "url": "https://bills.parliament.uk/bills/4190/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3498,7 +3114,7 @@
         "name": "UK Parliament, Bills site, Welfare Reform Bill stages",
         "url": "https://bills.parliament.uk/bills/4200/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3514,7 +3130,7 @@
         "name": "UK Parliament, Bills site, Vehicles (Registration) Bill stages",
         "url": "https://bills.parliament.uk/bills/4213/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3531,7 +3147,7 @@
         "name": "UK Parliament, Bills site, Child Savings Accounts (Mental Capacity and Disability) Bill stages",
         "url": "https://bills.parliament.uk/bills/4256/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3548,7 +3164,7 @@
         "name": "UK Parliament, Bills site, Outdoor Education Bill stages",
         "url": "https://bills.parliament.uk/bills/4259/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -3565,7 +3181,7 @@
         "name": "UK Parliament, Bills site, Neurodivergence (Screening and Teacher Training) Bill stages",
         "url": "https://bills.parliament.uk/bills/4265/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Withdrawn 2026-07-15",
       "bill_documents": "None yet",
       "routine": true
@@ -3582,7 +3198,7 @@
         "name": "UK Parliament, Bills site, Artificial Intelligence (Consent and Misuse) Bill stages",
         "url": "https://bills.parliament.uk/bills/4310/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3722,7 +3338,7 @@
         "name": "UK Parliament, Bills site, Child-like Sexual Abuse Dolls (Offences) Bill stages",
         "url": "https://bills.parliament.uk/bills/4176/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons report stage",
       "bill_documents": "Yes (8)",
       "routine": true
@@ -3739,7 +3355,7 @@
         "name": "UK Parliament, Bills site, Electricity Works (Small Business Compensation Proposals) Bill stages",
         "url": "https://bills.parliament.uk/bills/4188/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3755,7 +3371,7 @@
         "name": "UK Parliament, Bills site, Domestic Building Works (Consumer Protection) Bill stages",
         "url": "https://bills.parliament.uk/bills/4197/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3772,7 +3388,7 @@
         "name": "UK Parliament, Bills site, Consumer Insurance (Disclosure and Representations) Bill stages",
         "url": "https://bills.parliament.uk/bills/4210/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3789,7 +3405,7 @@
         "name": "UK Parliament, Bills site, Health Insurance (Exemption from Insurance Premium Tax) Bill stages",
         "url": "https://bills.parliament.uk/bills/4233/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3806,7 +3422,7 @@
         "name": "UK Parliament, Bills site, Highways Act 1980 (Amendment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4234/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3823,7 +3439,7 @@
         "name": "UK Parliament, Bills site, Lobular Breast Cancer Bill stages",
         "url": "https://bills.parliament.uk/bills/4246/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -3840,7 +3456,7 @@
         "name": "UK Parliament, Bills site, Home Cooling Bill stages",
         "url": "https://bills.parliament.uk/bills/4276/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)"
     },
@@ -3856,7 +3472,7 @@
         "name": "UK Parliament, Bills site, Artificial Superintelligence Bill stages",
         "url": "https://bills.parliament.uk/bills/4288/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -3873,7 +3489,7 @@
         "name": "UK Parliament, Bills site, Armed Forces Compensation Scheme and War Pension Scheme (Report) Bill stages",
         "url": "https://bills.parliament.uk/bills/4308/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3890,7 +3506,7 @@
         "name": "UK Parliament, Bills site, Compulsory Purchase (Fees) Bill stages",
         "url": "https://bills.parliament.uk/bills/4326/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -3906,7 +3522,7 @@
         "name": "UK Parliament, Bills site, Sale of Electric Personal Vehicles (Offences) Bill stages",
         "url": "https://bills.parliament.uk/bills/4338/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -3956,7 +3572,7 @@
         "url": "https://www.gov.uk/government/consultations/proposal-to-abolish-the-local-government-transparency-code"
       },
       "time": "23:59",
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "first_logged": "horizon scan"
     },
     {
@@ -3971,7 +3587,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpfirstquarterlyestimateukoctobertodecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -3986,7 +3602,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukdecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -4116,7 +3732,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/uklabourmarketfebruary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -4146,7 +3762,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukjanuary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "routine": true,
       "time": "07:00"
     },
@@ -4162,7 +3778,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukfebruary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30",
       "routine": true
     },
@@ -4178,7 +3794,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukjanuary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -4194,7 +3810,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/lowcarbonandrenewableenergyeconomyuk2025"
       },
-      "verified": "2026-12-03"
+      "verified": "2026-12-09"
     },
     {
       "id": "ons-householdcostsindicesforukhouseholdgroupsoctobertodecember2026",
@@ -4208,7 +3824,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/householdcostsindicesforukhouseholdgroupsoctobertodecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -4223,7 +3839,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/youngpeoplenotineducationemploymentortrainingneetukfebruary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -4238,7 +3854,7 @@
         "name": "UK Parliament, Bills site, Ceramics (Country of Origin Marking) Bill stages",
         "url": "https://bills.parliament.uk/bills/4166/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -4255,7 +3871,7 @@
         "name": "UK Parliament, Bills site, UK Food Labelling (Country of Origin) Bill stages",
         "url": "https://bills.parliament.uk/bills/4192/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4272,7 +3888,7 @@
         "name": "UK Parliament, Bills site, Anonymity of Suspects Bill stages",
         "url": "https://bills.parliament.uk/bills/4217/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4289,7 +3905,7 @@
         "name": "UK Parliament, Bills site, Arm's-Length Bodies (Review) Bill stages",
         "url": "https://bills.parliament.uk/bills/4218/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4306,7 +3922,7 @@
         "name": "UK Parliament, Bills site, National Health Service Co-Funding and Co-Payment Bill stages",
         "url": "https://bills.parliament.uk/bills/4236/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4323,7 +3939,7 @@
         "name": "UK Parliament, Bills site, Civil Aviation Authority (Ombudsman) Bill stages",
         "url": "https://bills.parliament.uk/bills/4247/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4340,7 +3956,7 @@
         "name": "UK Parliament, Bills site, Freedom of Information Act 2000 (Amendment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4267/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -4357,7 +3973,7 @@
         "name": "UK Parliament, Bills site, Members of Parliament (Prohibition of Second Jobs) (Motion) Bill stages",
         "url": "https://bills.parliament.uk/bills/4270/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -4374,7 +3990,7 @@
         "name": "UK Parliament, Bills site, Road Safety Plans Bill stages",
         "url": "https://bills.parliament.uk/bills/4283/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)"
     },
@@ -4390,7 +4006,7 @@
         "name": "UK Parliament, Bills site, Climate Change Act 2008 (Repeal) (No. 2) Bill stages",
         "url": "https://bills.parliament.uk/bills/4284/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4407,7 +4023,7 @@
         "name": "UK Parliament, Bills site, Personal Data (Digital Twins) Bill stages",
         "url": "https://bills.parliament.uk/bills/4295/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4423,7 +4039,7 @@
         "name": "UK Parliament, Bills site, Residential Use Class (Planning Permission) Bill stages",
         "url": "https://bills.parliament.uk/bills/4327/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4469,7 +4085,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/workingandworklesshouseholdsintheukoctobertodecember2026"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -4484,7 +4100,7 @@
         "name": "UK Parliament, Bills site, Gaza (Independent Public Inquiry) Bill stages",
         "url": "https://bills.parliament.uk/bills/4183/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -4501,7 +4117,7 @@
         "name": "UK Parliament, Bills site, Telecommunications (Fixed-term Contracts) Bill stages",
         "url": "https://bills.parliament.uk/bills/4187/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4517,7 +4133,7 @@
         "name": "UK Parliament, Bills site, Public Sector Equality Duty (Repeal) Bill stages",
         "url": "https://bills.parliament.uk/bills/4189/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4534,7 +4150,7 @@
         "name": "UK Parliament, Bills site, Caravan Site Licensing (Exemption of Motor Homes) Bill stages",
         "url": "https://bills.parliament.uk/bills/4224/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4550,7 +4166,7 @@
         "name": "UK Parliament, Bills site, Children’s Clothing (Value Added Tax) Bill stages",
         "url": "https://bills.parliament.uk/bills/4225/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4567,7 +4183,7 @@
         "name": "UK Parliament, Bills site, NHS England (Alternative Treatment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4237/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4584,7 +4200,7 @@
         "name": "UK Parliament, Bills site, Public Health (Control of Disease) Act 1984 (Amendment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4238/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4601,7 +4217,7 @@
         "name": "UK Parliament, Bills site, Planning Application Consultations (Mobile Network Operators) Bill stages",
         "url": "https://bills.parliament.uk/bills/4243/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4617,7 +4233,7 @@
         "name": "UK Parliament, Bills site, Leisure and Fitness Facilities (Value Added Tax) Bill stages",
         "url": "https://bills.parliament.uk/bills/4244/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4634,7 +4250,7 @@
         "name": "UK Parliament, Bills site, Hong Kong Economic and Trade Office Act 1996 (Repeal) Bill stages",
         "url": "https://bills.parliament.uk/bills/4245/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4651,7 +4267,7 @@
         "name": "UK Parliament, Bills site, Illegal Trading (Temporary Closure of Premises) Bill stages",
         "url": "https://bills.parliament.uk/bills/4287/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -4668,7 +4284,7 @@
         "name": "UK Parliament, Bills site, Planning and Development (Community Infrastructure) Bill stages",
         "url": "https://bills.parliament.uk/bills/4299/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4684,7 +4300,7 @@
         "name": "UK Parliament, Bills site, Flooding Bill stages",
         "url": "https://bills.parliament.uk/bills/4307/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4700,7 +4316,7 @@
         "name": "UK Parliament, Bills site, Perinatal Mental Health Assessments Bill stages",
         "url": "https://bills.parliament.uk/bills/4312/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -4717,7 +4333,7 @@
         "name": "UK Parliament, Bills site, Fashion Supply Chain (Code and Adjudicator) Bill stages",
         "url": "https://bills.parliament.uk/bills/4322/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4734,7 +4350,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukjanuary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -4750,7 +4366,7 @@
         "name": "UK Parliament, Bills site, Dementia (Specialist Support) Bill stages",
         "url": "https://bills.parliament.uk/bills/4182/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4767,7 +4383,7 @@
         "name": "UK Parliament, Bills site, Chalk Streams (UNESCO Natural World Heritage Site) Bill stages",
         "url": "https://bills.parliament.uk/bills/4193/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4784,7 +4400,7 @@
         "name": "UK Parliament, Bills site, Illegal Immigration (Offences) Bill stages",
         "url": "https://bills.parliament.uk/bills/4235/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4801,7 +4417,7 @@
         "name": "UK Parliament, Bills site, Regulatory Impact Assessments Bill stages",
         "url": "https://bills.parliament.uk/bills/4239/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4818,7 +4434,7 @@
         "name": "UK Parliament, Bills site, Medical Services (Rural Areas) Bill stages",
         "url": "https://bills.parliament.uk/bills/4257/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4835,7 +4451,7 @@
         "name": "UK Parliament, Bills site, Energy and Digital Infrastructure (Planning) Bill stages",
         "url": "https://bills.parliament.uk/bills/4269/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -4851,7 +4467,7 @@
         "name": "UK Parliament, Bills site, Military Operations Bill stages",
         "url": "https://bills.parliament.uk/bills/4286/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -4868,7 +4484,7 @@
         "name": "UK Parliament, Bills site, Abattoir Services Etc. Bill stages",
         "url": "https://bills.parliament.uk/bills/4329/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons first reading",
       "bill_documents": "None yet"
     },
@@ -4884,7 +4500,7 @@
         "name": "UK Parliament, Bills site, Abattoir Services Etc. Bill stages",
         "url": "https://bills.parliament.uk/bills/4329/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons first reading",
       "bill_documents": "None yet"
     },
@@ -4964,7 +4580,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/uklabourmarketmarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -4979,7 +4595,7 @@
         "name": "UK Parliament, Bills site, Barbers and Hairdressers (Registration) Bill stages",
         "url": "https://bills.parliament.uk/bills/4297/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -5010,7 +4626,7 @@
         "name": "UK Parliament, Bills site, Mobile Homes Bill stages",
         "url": "https://bills.parliament.uk/bills/4180/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5026,7 +4642,7 @@
         "name": "UK Parliament, Bills site, In-Person Banking Services Bill stages",
         "url": "https://bills.parliament.uk/bills/4181/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -5043,7 +4659,7 @@
         "name": "UK Parliament, Bills site, Scotland (Independence Referendum) Bill stages",
         "url": "https://bills.parliament.uk/bills/4194/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -5060,7 +4676,7 @@
         "name": "UK Parliament, Bills site, Hospitality (Value Added Tax) Bill stages",
         "url": "https://bills.parliament.uk/bills/4196/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5076,7 +4692,7 @@
         "name": "UK Parliament, Bills site, Rule of Law (Enforcement by Public Authorities) Bill stages",
         "url": "https://bills.parliament.uk/bills/4240/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5093,7 +4709,7 @@
         "name": "UK Parliament, Bills site, Vaccine Damage Payments Act 1979 (Review) Bill stages",
         "url": "https://bills.parliament.uk/bills/4241/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5110,7 +4726,7 @@
         "name": "UK Parliament, Bills site, Occupied Palestinian Territory (Trade with Israeli Settlements) Bill stages",
         "url": "https://bills.parliament.uk/bills/4252/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5127,7 +4743,7 @@
         "name": "UK Parliament, Bills site, Mental Capacity (Duty to Assess) Bill stages",
         "url": "https://bills.parliament.uk/bills/4261/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5144,7 +4760,7 @@
         "name": "UK Parliament, Bills site, Maximum Workplace Temperature Bill stages",
         "url": "https://bills.parliament.uk/bills/4263/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5161,7 +4777,7 @@
         "name": "UK Parliament, Bills site, Short-term Let Accommodation Bill stages",
         "url": "https://bills.parliament.uk/bills/4266/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5177,7 +4793,7 @@
         "name": "UK Parliament, Bills site, Hunting Act 2004 (Amendment) Bill stages",
         "url": "https://bills.parliament.uk/bills/4268/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -5194,7 +4810,7 @@
         "name": "UK Parliament, Bills site, Greyhound Racing Bill stages",
         "url": "https://bills.parliament.uk/bills/4282/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5211,7 +4827,7 @@
         "name": "UK Parliament, Bills site, Rural Communities (Public Services and Energy) Bill stages",
         "url": "https://bills.parliament.uk/bills/4298/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5227,7 +4843,7 @@
         "name": "UK Parliament, Bills site, Hares Bill stages",
         "url": "https://bills.parliament.uk/bills/4306/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5244,7 +4860,7 @@
         "name": "UK Parliament, Bills site, Wet Wipes (Labelling, Sale and Marketing) Bill stages",
         "url": "https://bills.parliament.uk/bills/4309/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5261,7 +4877,7 @@
         "name": "UK Parliament, Bills site, Utilities (Social Tariff) Bill stages",
         "url": "https://bills.parliament.uk/bills/4311/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5277,7 +4893,7 @@
         "name": "UK Parliament, Bills site, Developer Contributions (Infrastructure Delivery) Bill stages",
         "url": "https://bills.parliament.uk/bills/4315/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5293,7 +4909,7 @@
         "name": "UK Parliament, Bills site, Online Platforms (Regulation) Bill stages",
         "url": "https://bills.parliament.uk/bills/4324/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet"
     },
@@ -5309,7 +4925,7 @@
         "name": "UK Parliament, Bills site, Future Generations (Policy Impact) Bill stages",
         "url": "https://bills.parliament.uk/bills/4333/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5326,7 +4942,7 @@
         "name": "UK Parliament, Bills site, Water Company Executives (Repeat Environmental Offences) Bill stages",
         "url": "https://bills.parliament.uk/bills/4342/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5343,7 +4959,7 @@
         "name": "UK Parliament, Bills site, Water Regulation Bill stages",
         "url": "https://bills.parliament.uk/bills/4343/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5360,7 +4976,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukfebruary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5376,7 +4992,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukfebruary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "routine": true,
       "time": "07:00"
     },
@@ -5392,7 +5008,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukmarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30",
       "routine": true
     },
@@ -5597,7 +5213,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukfebruary2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5629,7 +5245,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/uklabourmarketapril2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -5644,7 +5260,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukmarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5660,7 +5276,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukmarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5676,7 +5292,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukapril2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "routine": true,
       "time": "09:30"
     },
@@ -5692,7 +5308,7 @@
         "name": "UK Parliament, Bills site, Hospice Funding Bill stages",
         "url": "https://bills.parliament.uk/bills/4178/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "Yes (4)",
       "routine": true
@@ -5709,7 +5325,7 @@
         "name": "UK Parliament, Bills site, English Ethnic Identity (Census Particulars) Bill stages",
         "url": "https://bills.parliament.uk/bills/4323/stages"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "bill_stage_now": "Commons second reading",
       "bill_documents": "None yet",
       "routine": true
@@ -5871,7 +5487,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpfirstquarterlyestimateukjanuarytomarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -5886,7 +5502,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukmarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5918,7 +5534,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/uklabourmarketmay2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00"
     },
     {
@@ -5933,7 +5549,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukapril2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5949,7 +5565,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/privaterentandhousepricesukmay2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30",
       "routine": true
     },
@@ -5965,7 +5581,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukapril2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "07:00",
       "routine": true
     },
@@ -5981,7 +5597,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/longterminternationalmigrationprovisionalyearendingdecember2026"
       },
-      "verified": "2026-12-03"
+      "verified": "2026-12-09"
     },
     {
       "id": "ons-householdcostsindicesforukhouseholdgroupsjanuarytomarch2027",
@@ -5995,7 +5611,7 @@
         "name": "ONS release calendar",
         "url": "https://www.ons.gov.uk/releases/householdcostsindicesforukhouseholdgroupsjanuarytomarch2027"
       },
-      "verified": "2026-12-03",
+      "verified": "2026-12-09",
       "time": "09:30"
     },
     {
@@ -6326,6 +5942,415 @@
       },
       "verified": "2026-11-26",
       "first_logged": "whats-new-2026-11-23"
+    },
+    {
+      "id": "bill-4030-21367",
+      "date": "2026-12-15",
+      "title": "Lords third reading of the Railways Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Government bill with no advisor flag. A Bill to make provision about railways and railway services; and for connected purposes. Documents published: yes (256) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 190 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Railways Bill stages",
+        "url": "https://bills.parliament.uk/bills/4030/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Lords third reading",
+      "bill_documents": "Yes (256)"
+    },
+    {
+      "id": "bill-4331-21396",
+      "date": "2026-12-15",
+      "title": "Commons money resolution of the Commonhold and Leasehold Reform Bill",
+      "category": "bill",
+      "rag": "a",
+      "status": "provisional",
+      "why": "Flagged Digital. A Bill to make provision about commonhold land; to prohibit the grant or assignment of certain new long residential leases of flats; to amend the Leasehold and Freehold Reform Act 2024 in relation to the prohibition of the grant or assignment of certain long residential leases of houses; to make provision about leasehold enfranchisement and the right to extend a long residential lease; to make provision about ground rent; to make provision about administration charges; to make provision about gigabit-capable broadband connections in leasehold premises; to make provision about advice concerning estate management matters; to make provision about remedies in connection with breach of covenants of long residential leases; to make provision about estate rentcharges and similar sums; and for connected purposes. Documents published: yes (17) (Bill text, Explanatory Notes, Impact Assessment, Delegated Powers Memorandum, 1 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Commonhold and Leasehold Reform Bill stages",
+        "url": "https://bills.parliament.uk/bills/4331/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (17)"
+    },
+    {
+      "id": "bill-4205-20946",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Hospitality Services (Value Added Tax Exemption) Bill",
+      "category": "bill",
+      "rag": "a",
+      "status": "provisional",
+      "why": "Flagged Visitor. A Bill to exempt providers of catering and accommodation services from VAT for fees and charges made in respect of the provision of those services; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Hospitality Services (Value Added Tax Exemption) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4205/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)"
+    },
+    {
+      "id": "bill-4206-20948",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Sporting and Physical Education Services (Value Added Tax Exemption) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to exempt providers of sporting and physical education services from VAT for fees and charges made in respect of the provision of sporting and physical education services, in cases where no existing exemption applies; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Sporting and Physical Education Services (Value Added Tax Exemption) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4206/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4209-20952",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Tax Reliefs Bill",
+      "category": "bill",
+      "rag": "a",
+      "status": "provisional",
+      "why": "Flagged Local. A Bill to make provision about the relief of taxation in respect of private education, private healthcare, mortgage interest payments for primary residences, certain transport costs relating to employment and private pension contributions; to make further provision relating to the relief of taxation; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Tax Reliefs Bill stages",
+        "url": "https://bills.parliament.uk/bills/4209/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)"
+    },
+    {
+      "id": "bill-4214-20959",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Meat (Information About Method of Killing) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to require producers, suppliers and retailers of meat to indicate clearly whether the animal has been killed in accordance with religious rites without prior stunning; to require the Secretary of State to collect and publish specified information relating to meat slaughtered in accordance with such practice; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Meat (Information About Method of Killing) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4214/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4215-20961",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Public Sector Exit Payments (Limitation) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to limit exit payments made by some public sector organisations to employees; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Public Sector Exit Payments (Limitation) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4215/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4216-20963",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Statutory Instruments Act 1946 (Amendment) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to provide that a draft statutory instrument which is subject to the affirmative resolution procedure may be amended by either House of Parliament before it is approved; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Statutory Instruments Act 1946 (Amendment) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4216/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4219-20971",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Arm's-Length Bodies (Accountability to Parliament) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to make provision for Arm's-Length Bodies to be directly accountable to Parliament. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Arm's-Length Bodies (Accountability to Parliament) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4219/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4220-20975",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Bailiffs (Warrants of Possession) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to set maximum time limits within which a bailiff’s warrant of possession appointment date must be granted; to make provision for alternative methods of executing warrants of possession; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Bailiffs (Warrants of Possession) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4220/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4221-20978",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Bank of England (Inflation Targets) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to make provision for penalties against the Court of Directors of the Bank of England for failure to meet inflation targets. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Bank of England (Inflation Targets) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4221/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4222-20980",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the BBC Licence Fee Non-Payment (Decriminalisation for Over-75s) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to de-criminalise the non-payment of the BBC licence fee by persons aged over seventy-five; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, BBC Licence Fee Non-Payment (Decriminalisation for Over-75s) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4222/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4223-20982",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the British Broadcasting Corporation (Privatisation) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to make provision for the privatisation of the British Broadcasting Corporation; and for connected purposes. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, British Broadcasting Corporation (Privatisation) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4223/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "bill-4227-20991",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Covid-19 Vaccine Damage Payments Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to place a duty on the Secretary of State to make provision about financial assistance to persons who have suffered disablement following vaccination against Covid-19 and to the next of kin of persons who have died shortly after vaccination against Covid-19; to require the Secretary of State to report to Parliament on the merits of a no-fault compensation scheme to provide such financial assistance, on whether there should be any upper limit on the financial assistance available, on the criteria for eligibility and on whether payment should be made in all cases where there is no other reasonable cause for the death or disablement suffered; to provide for a special time limit under the Limitation Act 1980 for actions in respect of personal injury or death following a Covid-19 vaccination; and for connected purposes. Documents published: yes (5) (Bill text, Explanatory Notes).",
+      "source": {
+        "name": "UK Parliament, Bills site, Covid-19 Vaccine Damage Payments Bill stages",
+        "url": "https://bills.parliament.uk/bills/4227/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (5)",
+      "routine": true
+    },
+    {
+      "id": "bill-4228-20993",
+      "date": "2027-01-15",
+      "title": "Commons second reading of the Dangerous Dogs Act 1991 (Amendment) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to provide that, before making any order to designate a type of dog for the purposes of section 1 or 2 of the Dangerous Dogs Act 1991, the Secretary of State must carry out a public consultation and publish a comparative review of data showing the incidences of fatalities resulting from bites of dogs of that type in the last three years. Documents published: yes (4) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Dangerous Dogs Act 1991 (Amendment) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4228/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (4)",
+      "routine": true
+    },
+    {
+      "id": "consult-ons-cpi-tables",
+      "date": "2027-01-27",
+      "title": "ONS consultation closes on reducing the monthly consumer price inflation reference tables",
+      "category": "consultation",
+      "rag": "g",
+      "status": "confirmed",
+      "why": "Decides which inflation tables stay published. No underlying data is removed.",
+      "source": {
+        "name": "ONS Economic Forum slides, 23 November 2026, and the ONS consultation page",
+        "url": "https://consultations.ons.gov.uk/external-affairs/reducing-tables-in-monthly-cpi-reference-table/"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-12-09"
+    },
+    {
+      "id": "jobs-guarantee-phase-one-ends",
+      "date": "2027-01-31",
+      "title": "Jobs Guarantee Phase One matching ends",
+      "category": "policy",
+      "rag": "g",
+      "status": "confirmed",
+      "why": "Phase One employers can keep matching eligible young people into jobs until this date. The national rollout, live since 23 November 2026, carries on to 1 November 2028.",
+      "source": {
+        "name": "DWP, Jobs Guarantee, updated 23 November 2026",
+        "url": "https://www.gov.uk/government/publications/jobs-guarantee"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "policy-update-2026-12"
+    },
+    {
+      "id": "local-audit-backstop-2025-26",
+      "date": "2027-01-31",
+      "title": "Backstop date for publishing audited 2025/26 council accounts",
+      "category": "policy",
+      "rag": "g",
+      "status": "confirmed",
+      "why": "Councils that miss it are named on MHCLG's non-compliance list. Gateshead is not on the current list.",
+      "source": {
+        "name": "MHCLG, Addressing the local audit backlog in England: non-compliance lists, updated 30 November 2026",
+        "url": "https://www.gov.uk/government/publications/addressing-the-local-audit-backlog-in-england-non-compliance-lists"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-12-09"
+    },
+    {
+      "id": "total-place-trailblazers-start",
+      "date": "2027-01-31",
+      "date_label": "New year 2027",
+      "title": "Total Place 2.0 trailblazers start in five places",
+      "category": "policy",
+      "rag": "g",
+      "status": "expected",
+      "why": "Blackpool, Leicester, Middlesbrough, Southampton and Stoke-on-Trent start in the new year. Gateshead is already in NEMSA's Place Based Budgets pilot. The source gives no day.",
+      "source": {
+        "name": "Cabinet Office, One size fits none, 1 December 2026",
+        "url": "https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "policy-update-2026-12"
+    },
+    {
+      "id": "bill-4344-21402",
+      "date": "2027-03-19",
+      "title": "Commons second reading of the Removal of Peerages Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "provisional",
+      "why": "Private members' (presentation) bill with no advisor flag. A Bill to make provision about the removal of peerages in certain circumstances; to provide that the removal of a peerage removes any right to sit in the House of Lords; and for connected purposes. Documents published: none yet.",
+      "source": {
+        "name": "UK Parliament, Bills site, Removal of Peerages Bill stages",
+        "url": "https://bills.parliament.uk/bills/4344/stages"
+      },
+      "verified": "2026-12-09",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "None yet",
+      "routine": true
+    },
+    {
+      "id": "dwp-sme-manager-health-training-ends",
+      "date": "2027-03-31",
+      "date_label": "March 2027",
+      "title": "Free DWP training for small business managers on employee health ends",
+      "category": "funding",
+      "rag": "g",
+      "status": "confirmed",
+      "why": "Open to managers in Gateshead's small and medium-sized firms until it closes.",
+      "source": {
+        "name": "DWP, Free training to help small businesses support employee health and tackle workplace sickness, 1 December 2026",
+        "url": "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-12-09"
+    },
+    {
+      "id": "sds-funding-details",
+      "date": "2027-03-31",
+      "date_label": "By March 2027",
+      "title": "Funding details for authorities preparing spatial development strategies",
+      "category": "policy",
+      "rag": "a",
+      "status": "expected",
+      "why": "The North East is one of 34 areas that must prepare a spatial development strategy, led by the mayor. MHCLG says funding details come later this financial year.",
+      "source": {
+        "name": "MHCLG, New cross-boundary areas confirmed to join-up new homes, jobs and infrastructure, 2 December 2026",
+        "url": "https://www.gov.uk/government/news/new-cross-boundary-areas-confirmed-to-join-up-new-homes-jobs-and-infrastructure"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-12-09"
+    },
+    {
+      "id": "jobs-guarantee-care-leavers-day-one",
+      "date": "2027-04-01",
+      "date_label": "From April 2027",
+      "title": "Care leavers aged 18 to 24 can join the Jobs Guarantee from day one of a Universal Credit claim",
+      "category": "policy",
+      "rag": "g",
+      "status": "confirmed",
+      "why": "Brings forward the six-month funded job for care leavers, who otherwise wait 12 months on Universal Credit.",
+      "source": {
+        "name": "DWP, Care leavers to be fast-tracked into work through guaranteed jobs scheme, 30 November 2026",
+        "url": "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-12-09"
+    },
+    {
+      "id": "mineworkers-pension-increase",
+      "date": "2027-04-01",
+      "date_label": "From April 2027",
+      "title": "Mineworkers' Pension Scheme pensions rise by around £18 a week, backdated to November 2024",
+      "category": "policy",
+      "rag": "g",
+      "status": "confirmed",
+      "why": "Reaches former mineworkers and their families in coalfield areas including Gateshead.",
+      "source": {
+        "name": "HM Treasury, Chancellor ends 'decades-long injustice' for former miners with £1.2bn pension scheme transfer, 4 December 2026",
+        "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-12-09"
+    },
+    {
+      "id": "ncip-first-stage",
+      "date": "2027-12-31",
+      "date_label": "Late 2027",
+      "title": "First stage of the National Cloud Infrastructure Programme expected",
+      "category": "policy",
+      "rag": "g",
+      "status": "expected",
+      "why": "Government cloud buying brought together, with more chances for British tech firms to supply the public sector. Industry engagement starts in December 2026.",
+      "source": {
+        "name": "DCMS, Launch of new National Cloud Infrastructure Programme, 2 December 2026",
+        "url": "https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "policy-update-2026-12"
     }
   ],
   "pending_verification": [
@@ -6616,6 +6641,38 @@
         "2026-11-18 Additional data for the business rates retention reset published",
         "2026-11-18 Private rent and house prices",
         "2026-12-04 Commons second reading of the Early Release of Prisoners (Restriction) Bill"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "run": "whats-new-2026-12-09",
+      "note": "ONS sweep (1 moved: business dynamism and productivity 9 to 16 December; 23 past items retired to archive) and bills sweep (second-reading dates moved after the 4 December sitting) applied. Hand-added from the edition, all verified at source on 9 December 2026: spatial development strategy funding details (by March 2027), care leavers' day-one access to the Jobs Guarantee and the Mineworkers' Pension Scheme increase (both April 2027), the end of DWP's small business manager training (March 2027), ONS's inflation tables consultation (27 January) and the 2025/26 audit backstop (31 January). NatWest tracker marked published.",
+      "added": [
+        "sds-funding-details",
+        "jobs-guarantee-care-leavers-day-one",
+        "mineworkers-pension-increase",
+        "dwp-sme-manager-health-training-ends",
+        "consult-ons-cpi-tables",
+        "local-audit-backstop-2025-26"
+      ],
+      "changed": [
+        "pmi-natwest-uk-regional-growth-tracker-2026-12-09: published 9 December",
+        "bics-registration-close: 14 December 2026 23:59 re-verified"
+      ],
+      "removed": []
+    },
+    {
+      "date": "2026-12-09",
+      "run": "policy-update-2026-12",
+      "note": "Dates from the December Policy Update. Three added, each verified at source on 9 December 2026. Every other dated item in the edition was already held and verified today with the What's New. The council land consents consultation was withdrawn from gov.uk on 4 December and moved to the archive.",
+      "added": [
+        "jobs-guarantee-phase-one-ends",
+        "total-place-trailblazers-start",
+        "ncip-first-stage"
+      ],
+      "changed": [],
+      "removed": [
+        "consult-council-land-consents: consultation page withdrawn 4 December 2026 (redirects to GOV.UK home), moved to archive"
       ]
     }
   ],
@@ -8304,6 +8361,390 @@
       "bill_documents": "None yet",
       "routine": true,
       "retired": "Dropped from the Bills site schedule before its date, found 2026-12-03"
+    },
+    {
+      "id": "ons-businessdemography2025",
+      "date": "2026-11-19",
+      "title": "Business demography 2025",
+      "category": "data",
+      "rag": "a",
+      "status": "published",
+      "why": "Published. Gateshead's business births rose to 750 in 2025 and deaths fell to 610, and five-year survival for businesses born in 2020 is 41.3% against 37.5% for England.",
+      "source": {
+        "name": "ONS, Business Demography, UK reference tables, 2025 edition, 19 November 2026",
+        "url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable"
+      },
+      "verified": "2026-11-19",
+      "time": "09:30"
+    },
+    {
+      "id": "school-exclusion-cfe",
+      "date": "2026-11-19",
+      "time": "23:59",
+      "title": "Call for evidence closes on school exclusion reform",
+      "category": "consultation",
+      "rag": "g",
+      "status": "published",
+      "why": "Exclusion and absence are linked to young people becoming NEET. A matter for education colleagues.",
+      "source": {
+        "name": "DfE, School exclusion reform, call for evidence, 15 October 2026",
+        "url": "https://www.gov.uk/government/calls-for-evidence/school-exclusion-reform"
+      },
+      "verified": "2026-11-09",
+      "first_logged": "whats-new-2026-10-19"
+    },
+    {
+      "id": "bill-4134-20779",
+      "date": "2026-11-20",
+      "title": "Lords second reading of the European Union (Withdrawal Arrangements) Bill [HL]",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Private members' (Lords) bill with no advisor flag. A Bill to make provision to modify the effect on domestic law of arrangements relating to the withdrawal of the United Kingdom from the European Union; and for connected purposes. Documents published: yes (1) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, European Union (Withdrawal Arrangements) Bill [HL] stages",
+        "url": "https://bills.parliament.uk/bills/4134/stages"
+      },
+      "verified": "2026-11-16",
+      "bill_stage_now": "Lords second reading",
+      "bill_documents": "Yes (1)",
+      "routine": true
+    },
+    {
+      "id": "bill-4136-20782",
+      "date": "2026-11-20",
+      "title": "Lords second reading of the Corporate Waste Responsibility Bill [HL]",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Private members' (Lords) bill with no advisor flag. A Bill to require large companies to appoint a named director responsible for compliance with statutory waste duty of care obligations; to make such companies financially responsible for the clean-up and clearance of waste they have generated or controlled where that waste is mismanaged and the duty of care has not been discharged; and for connected purposes. Documents published: yes (2) (Bill text, Committee report).",
+      "source": {
+        "name": "UK Parliament, Bills site, Corporate Waste Responsibility Bill [HL] stages",
+        "url": "https://bills.parliament.uk/bills/4136/stages"
+      },
+      "verified": "2026-11-16",
+      "bill_stage_now": "Lords second reading",
+      "bill_documents": "Yes (2)",
+      "routine": true
+    },
+    {
+      "id": "bill-4144-20798",
+      "date": "2026-11-20",
+      "title": "Lords second reading of the Complications from Abortions (Annual Report) Bill [HL]",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Private members' (Lords) bill with no advisor flag. A Bill to require the Secretary of State to publish an annual report on complications from abortions in England; and for connected purposes. Documents published: yes (1) (Bill text).",
+      "source": {
+        "name": "UK Parliament, Bills site, Complications from Abortions (Annual Report) Bill [HL] stages",
+        "url": "https://bills.parliament.uk/bills/4144/stages"
+      },
+      "verified": "2026-11-16",
+      "bill_stage_now": "Lords second reading",
+      "bill_documents": "Yes (1)",
+      "routine": true
+    },
+    {
+      "id": "uk-eu-summit-2026",
+      "date": "2026-11-20",
+      "title": "Second UK-EU summit, Brussels",
+      "category": "policy",
+      "rag": "g",
+      "status": "published",
+      "why": "Possible deals on trade costs and red tape for businesses.",
+      "source": {
+        "name": "No.10, Prime Minister to attend UK-EU summit in Brussels on 20 November, 12 October 2026",
+        "url": "https://www.gov.uk/government/news/prime-minister-to-attend-uk-eu-summit-in-brussels-on-20-november"
+      },
+      "verified": "2026-11-23",
+      "first_logged": "whats-new-2026-10-14"
+    },
+    {
+      "id": "ons-publicsectorfinancesukoctober2026",
+      "date": "2026-11-20",
+      "title": "Public sector finances",
+      "category": "data",
+      "rag": "g",
+      "status": "published",
+      "why": "Fiscal backdrop.",
+      "source": {
+        "name": "ONS release calendar",
+        "url": "https://www.ons.gov.uk/releases/publicsectorfinancesukoctober2026"
+      },
+      "verified": "2026-11-16",
+      "time": "07:00",
+      "routine": true
+    },
+    {
+      "id": "corporate-tax-simplification",
+      "date": "2026-11-21",
+      "time": "23:59",
+      "title": "Consultation closes on corporate tax simplification for business investment",
+      "category": "consultation",
+      "rag": "g",
+      "status": "published",
+      "why": "Changes to how business investment is treated for tax. Relevant to the investment case for firms in the borough.",
+      "source": {
+        "name": "HM Treasury, opened 28 October 2026",
+        "url": "https://www.gov.uk/government/consultations/corporate-tax-simplification-for-business-investment"
+      },
+      "verified": "2026-11-16",
+      "first_logged": "horizon scan"
+    },
+    {
+      "id": "bill-4296-21307",
+      "date": "2026-11-23",
+      "title": "Lords committee stage of the Church Appointments (Repeal of Discriminatory Provision) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to Repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments. Documents published: yes (14) (Bill text, Explanatory Notes, Library briefing, Committee report, 3 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Church Appointments (Repeal of Discriminatory Provision) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4296/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Lords committee stage",
+      "bill_documents": "Yes (14)"
+    },
+    {
+      "id": "bill-4296-21308",
+      "date": "2026-11-23",
+      "title": "Lords report stage of the Church Appointments (Repeal of Discriminatory Provision) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to Repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments. Documents published: yes (14) (Bill text, Explanatory Notes, Library briefing, Committee report, 3 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Church Appointments (Repeal of Discriminatory Provision) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4296/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Lords committee stage",
+      "bill_documents": "Yes (14)"
+    },
+    {
+      "id": "bill-4296-21309",
+      "date": "2026-11-23",
+      "title": "Lords third reading of the Church Appointments (Repeal of Discriminatory Provision) Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to Repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments. Documents published: yes (14) (Bill text, Explanatory Notes, Library briefing, Committee report, 3 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Church Appointments (Repeal of Discriminatory Provision) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4296/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Lords committee stage",
+      "bill_documents": "Yes (14)"
+    },
+    {
+      "id": "bill-4316-21306",
+      "date": "2026-11-23",
+      "title": "Commons second reading of the Finance Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to make provision in connection with finance. Documents published: yes (9) (Bill text, Explanatory Notes).",
+      "source": {
+        "name": "UK Parliament, Bills site, Finance Bill stages",
+        "url": "https://bills.parliament.uk/bills/4316/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (9)"
+    },
+    {
+      "id": "bill-4316-21352",
+      "date": "2026-11-23",
+      "title": "Commons programme motion of the Finance Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to make provision in connection with finance. Documents published: yes (9) (Bill text, Explanatory Notes).",
+      "source": {
+        "name": "UK Parliament, Bills site, Finance Bill stages",
+        "url": "https://bills.parliament.uk/bills/4316/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons second reading",
+      "bill_documents": "Yes (9)"
+    },
+    {
+      "id": "jobs-guarantee-gb-rollout",
+      "date": "2026-11-23",
+      "title": "Jobs Guarantee rolls out across Great Britain",
+      "category": "policy",
+      "rag": "a",
+      "status": "published",
+      "why": "A fully funded six-month job for 18-24 year olds on Universal Credit and looking for work after 18 months out of work, falling to 12 months from April 2027.",
+      "source": {
+        "name": "DWP, Jobs Guarantee, updated 23 November 2026",
+        "url": "https://www.gov.uk/government/publications/jobs-guarantee"
+      },
+      "verified": "2026-11-30",
+      "first_logged": "economic-update-2026-11"
+    },
+    {
+      "id": "jobs-guarantee-national",
+      "date": "2026-11-23",
+      "title": "Job guarantee rolls out across Great Britain for 18 to 24 year olds on Universal Credit",
+      "category": "policy",
+      "rag": "r",
+      "status": "published",
+      "why": "Funded six-month jobs for young people across 25 areas of Great Britain. DWP's preferred partner for the North East and Tees Valley is Ingeus UK Ltd, subject to the grant funding agreement. The 18 to 24 claimant count is where Gateshead is most exposed.",
+      "source": {
+        "name": "DWP, Jobs Guarantee, updated 23 November 2026",
+        "url": "https://www.gov.uk/government/publications/jobs-guarantee"
+      },
+      "verified": "2026-11-30",
+      "action": "Size both eligible Gateshead cohorts and find out when the North East partner starts taking referrals",
+      "first_logged": "whats-new-2026-09-21"
+    },
+    {
+      "id": "pmi-uk-flash-pmi-2026-11-23",
+      "date": "2026-11-23",
+      "time": "09:30",
+      "title": "UK Flash PMI",
+      "category": "survey",
+      "rag": "g",
+      "status": "published",
+      "why": "Early read on November activity, the first after the Budget.",
+      "source": {
+        "name": "S&P Global, PMI release calendar",
+        "url": "https://www.pmi.spglobal.com/Public/Release/ReleaseDates?language=en"
+      },
+      "verified": "2026-11-09",
+      "first_logged": "horizon scan"
+    },
+    {
+      "id": "ifg-devolab-health-inactivity",
+      "date": "2026-11-23",
+      "time": "13:30",
+      "title": "Institute for Government event on how mayors can tackle health-related inactivity",
+      "category": "policy",
+      "rag": "g",
+      "status": "published",
+      "why": "Case studies from three mayoral authorities, with a policy briefing to follow. Relevant to Gateshead's inactivity position.",
+      "source": {
+        "name": "Institute for Government, IfG DevoLab #7: How can mayors help to tackle health-related inactivity?",
+        "url": "https://www.instituteforgovernment.org.uk/event/devolab-7-health-related-inactivity"
+      },
+      "verified": "2026-11-09",
+      "first_logged": "whats-new-2026-11-09"
+    },
+    {
+      "id": "bill-4035-21297",
+      "date": "2026-11-24",
+      "title": "Commons consideration of Lords amendments of the Cyber Security and Resilience (Network and Information Systems) Bill",
+      "category": "bill",
+      "rag": "a",
+      "status": "published",
+      "why": "Flagged Digital. A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities. Documents published: yes (185) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 105 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Cyber Security and Resilience (Network and Information Systems) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4035/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons programme motion",
+      "bill_documents": "Yes (185)"
+    },
+    {
+      "id": "bill-4035-21354",
+      "date": "2026-11-24",
+      "title": "Commons programme motion of the Cyber Security and Resilience (Network and Information Systems) Bill",
+      "category": "bill",
+      "rag": "a",
+      "status": "published",
+      "why": "Flagged Digital. A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities. Documents published: yes (185) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Committee report, Written evidence, 105 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Cyber Security and Resilience (Network and Information Systems) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4035/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons programme motion",
+      "bill_documents": "Yes (185)"
+    },
+    {
+      "id": "bill-4065-21289",
+      "date": "2026-11-24",
+      "title": "Commons consideration of Lords amendments of the Armed Forces Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to continue the Armed Forces Act 2006; to amend that Act and other enactments relating to the armed forces; to make provision about the reserve forces; to make provision about visiting forces; to make provision about the Ministry of Defence Police; to make provision about the defence functions of the Oil and Pipelines Agency; to make provision about the protection of military remains; and for connected purposes. Documents published: yes (117) (Bill text, Explanatory Notes, Library briefing, Delegated Powers Memorandum, Committee report, 85 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Armed Forces Bill stages",
+        "url": "https://bills.parliament.uk/bills/4065/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons programme motion",
+      "bill_documents": "Yes (117)"
+    },
+    {
+      "id": "bill-4065-21353",
+      "date": "2026-11-24",
+      "title": "Commons programme motion of the Armed Forces Bill",
+      "category": "bill",
+      "rag": "g",
+      "status": "published",
+      "why": "Government bill with no advisor flag. A Bill to continue the Armed Forces Act 2006; to amend that Act and other enactments relating to the armed forces; to make provision about the reserve forces; to make provision about visiting forces; to make provision about the Ministry of Defence Police; to make provision about the defence functions of the Oil and Pipelines Agency; to make provision about the protection of military remains; and for connected purposes. Documents published: yes (117) (Bill text, Explanatory Notes, Library briefing, Delegated Powers Memorandum, Committee report, 85 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Armed Forces Bill stages",
+        "url": "https://bills.parliament.uk/bills/4065/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons programme motion",
+      "bill_documents": "Yes (117)"
+    },
+    {
+      "id": "bill-4305-21287",
+      "date": "2026-11-24",
+      "title": "Commons committee stage of the Building Safety (Remediation of Unsafe Cladding etc) Bill",
+      "category": "bill",
+      "rag": "a",
+      "status": "published",
+      "why": "Flagged Local. A Bill to make provision about fire safety in buildings containing multiple dwellings, including provision for the assessment and remediation of external walls that give rise to risks from fire, and the mitigation of such risks, in taller buildings; to make provision for the obtaining and recording of information about buildings containing residential accommodation; to make provision about liabilities in connection with unsafe construction products; and to make other provision in connection with the safety and management of residential buildings. This stage has 2 sittings scheduled, the last on 2026-11-26. Documents published: yes (59) (Bill text, Explanatory Notes, Impact Assessment, Library briefing, Delegated Powers Memorandum, Written evidence, 24 other).",
+      "source": {
+        "name": "UK Parliament, Bills site, Building Safety (Remediation of Unsafe Cladding etc) Bill stages",
+        "url": "https://bills.parliament.uk/bills/4305/stages"
+      },
+      "verified": "2026-11-23",
+      "bill_stage_now": "Commons committee stage",
+      "bill_documents": "Yes (59)"
+    },
+    {
+      "id": "ons-regionalandsubregionallabourproductivityuk2024",
+      "date": "2026-11-24",
+      "title": "Regional and subregional labour productivity, 2024",
+      "category": "data",
+      "rag": "r",
+      "status": "published",
+      "why": "Gateshead's GVA per hour and per filled job for 2024, on the current method. Postponed from 5 November for a seasonal adjustment review of the new headline productivity measures, and still before the December LEA data freeze.",
+      "source": {
+        "name": "ONS release calendar",
+        "url": "https://www.ons.gov.uk/releases/regionalandsubregionallabourproductivityuk2024"
+      },
+      "verified": "2026-11-30",
+      "time": "09:30",
+      "action": "Re-run the productivity analysis on the day"
+    },
+    {
+      "id": "consult-council-land-consents",
+      "date": "2027-01-08",
+      "time": "23:59",
+      "title": "Consultation closes on updating general consents on council land",
+      "category": "consultation",
+      "rag": "g",
+      "status": "withdrawn",
+      "why": "Would let councils dispose of land more flexibly to build social homes. Property colleagues may want to respond. The consultation page was taken down on 4 December 2026 and now redirects to the GOV.UK home page, so no closing date can be read.",
+      "source": {
+        "name": "MHCLG, Updating general consents on council land",
+        "url": "https://www.gov.uk/government/consultations/updating-general-consents-on-council-land"
+      },
+      "verified": "2026-12-09",
+      "first_logged": "whats-new-2026-11-30"
     }
   ]
 }

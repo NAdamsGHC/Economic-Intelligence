@@ -1,8 +1,8 @@
 {
  "site": "https://nadamsghc.github.io/Economic-Intelligence",
- "updated": "30 November 2026",
+ "updated": "9 December 2026",
  "schedule": {
-  "updated": "30 November 2026",
+  "updated": "9 December 2026",
   "months": [
    {
     "id": "2026-07",
@@ -176,6 +176,11 @@
      "2026-12": [
       {
        "label": "Wed 9",
+       "status": "released",
+       "href": "briefs/whats-new-2026-12-09.html"
+      },
+      {
+       "label": "Mon 14",
        "status": "next"
       },
       {
@@ -334,13 +339,15 @@
      ],
      "2026-12": [
       {
-       "label": "Thu 3",
-       "status": "next"
+       "label": "Wed 9",
+       "status": "released",
+       "href": "policy/policy-update-2026-12.html"
       }
      ],
      "2027-01": [
       {
-       "label": "Fri 8"
+       "label": "Fri 8",
+       "status": "next"
       }
      ],
      "2027-02": [
@@ -502,6 +509,41 @@
     "housebuilding",
     "pride in place",
     "national care service",
+    "consultations",
+    "nemsa"
+   ]
+  },
+  {
+   "id": "policy-2026-12",
+   "title": "Policy update, December 2026",
+   "path": "policy/policy-update-2026-12.html",
+   "topic": "Policy",
+   "description": "Seventh edition, scan covering 12 November to 9 December 2026. The government answered the Milburn Review with locally led youth services from next year, the Jobs Guarantee went live in the North East, and Jobs Plans followed for advanced manufacturing, creative industries and defence. The 2027-28 settlement is due in December. The North East must prepare a spatial development strategy, the transparency code may be scrapped, Gateshead receives £8,793,900 for the Household Energy Payment, and manufacturers have until 14 December to apply for help with electricity costs. NEMSA gets up to £500,000 to test AI and data in public services.",
+   "sources": "Briefing · HTML · gov.uk · NE MSA",
+   "series": "policy-update",
+   "date": "2026-12-09",
+   "keywords": [
+    "policy",
+    "bulletin",
+    "local government finance settlement",
+    "business rates",
+    "total place",
+    "place based budgets",
+    "high street rental auctions",
+    "spatial development strategy",
+    "local audit",
+    "transparency code",
+    "bics",
+    "young entrepreneurs allowance",
+    "nepo",
+    "household energy payment",
+    "infrastructure pipeline",
+    "milburn review",
+    "jobs guarantee",
+    "jobs plans",
+    "timms review",
+    "curriculum",
+    "digital devolution",
     "consultations",
     "nemsa"
    ]
@@ -706,6 +748,37 @@
     "social value",
     "departmental log",
     "rag"
+   ]
+  },
+  {
+   "id": "whats-new-2026-12-09",
+   "title": "What's New, 9 December 2026",
+   "path": "briefs/whats-new-2026-12-09.html",
+   "topic": "What's New",
+   "description": "The weekly edition covering 30 November to 9 December, a catch-up of ten days. Manufacturers have until 14 December to apply for help with electricity costs. Gateshead receives £8,793,900 to pay the £100 Household Energy Payment from 4 January. The North East must prepare a spatial development strategy, a Local Audit Office is launched and the transparency code may be scrapped. Youth jobs plans, a Young Entrepreneurs Allowance modelled on a North East pilot, Total Place 2.0 building on a Gateshead and South Tyneside pilot, £1.2bn for former miners, affordable housing figures, ONS forum news and up to £500,000 for NEMSA to test AI in public services. The complete departmental log carries 357 rows, folded away rather than cut.",
+   "sources": "BIST, British Industrial Competitiveness Scheme; MHCLG, Household Energy Payment 2027 guidance, spatial development strategy areas, local audit and transparency code consultations, Place Based Budgets, Affordable housing supply 2025 to 2026; Cabinet Office, Total Place 2.0; DWP, DfE, BIST, DCMS and MOD youth and Jobs Plans announcements; HM Treasury, Mineworkers' Pension Scheme; DCMS, Digital Devolution Accelerator Fund; ONS Economic Forum; UK Parliament Bills API; gov.uk departmental feeds and the watched advisory bodies. All figures quoted as published, pulled 9 December 2026.",
+   "series": "whats-new",
+   "date": "2026-12-09",
+   "keywords": [
+    "whats new",
+    "weekly",
+    "round-up",
+    "bics",
+    "electricity costs",
+    "household energy payment",
+    "spatial development strategy",
+    "local audit",
+    "transparency code",
+    "jobs plans",
+    "young entrepreneurs allowance",
+    "total place",
+    "place based budgets",
+    "miners pension",
+    "affordable housing",
+    "ons forum",
+    "digital devolution",
+    "nemsa",
+    "bills"
    ]
   },
   {
@@ -1778,5 +1851,5 @@
    "featured": false
   }
  ],
- "updated_at": "2026-11-30T12:00:00+00:00"
+ "updated_at": "2026-12-09T12:00:00+00:00"
 }
