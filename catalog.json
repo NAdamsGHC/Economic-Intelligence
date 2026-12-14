@@ -1,8 +1,8 @@
 {
  "site": "https://nadamsghc.github.io/Economic-Intelligence",
- "updated": "9 December 2026",
+ "updated": "14 December 2026",
  "schedule": {
-  "updated": "9 December 2026",
+  "updated": "14 December 2026",
   "months": [
    {
     "id": "2026-07",
@@ -181,6 +181,11 @@
       },
       {
        "label": "Mon 14",
+       "status": "released",
+       "href": "briefs/whats-new-2026-12-14.html"
+      },
+      {
+       "label": "Mon 21",
        "status": "next"
       },
       {
@@ -748,6 +753,47 @@
     "social value",
     "departmental log",
     "rag"
+   ]
+  },
+  {
+   "id": "whats-new-2026-12-14",
+   "title": "What's New, 14 December 2026",
+   "path": "briefs/whats-new-2026-12-14.html",
+   "topic": "What's New",
+   "description": "The weekly edition covering 9 to 14 December. The consultation on the fire and rehire code closes on 17 December. ONS has found an error in real GVA for local authorities, with a correction due by the end of December. Connect to Work and Restart figures, 180 Youth Hubs and North East apprenticeship starts of 19,790, with area breakdowns delayed by the DWP cyber-attack. Gateshead life expectancy at birth of 77.3 years for men and 81.4 for women, UK GDP flat in October, Census 2031 topics, the North East Fund, council staff training and the settlement still to come. The complete departmental log carries 147 rows, folded away rather than cut.",
+   "sources": "BIST, Make Work Pay dismissal and re-engagement code consultation and research; ONS, regional GDP notice of 1 December, life expectancy for local areas 2023 to 2025, GDP monthly estimate October 2026, Census 2031 topic consultation outcomes, LFS and APS local government feedback; DWP, Connect to Work, Restart Scheme and Youth Hubs; DfE, Apprenticeships 2025/26; MHCLG, council tax information letter 10/2026 and local government reorganisation; Cabinet Office, council training, Places for Growth and the National Cyber Action Plan; Bank of England Agents' summary; S&P Global release calendar; UK Parliament Bills API; gov.uk departmental feeds and the watched advisory bodies. All figures quoted as published, pulled 14 December 2026.",
+   "series": "whats-new",
+   "date": "2026-12-14",
+   "keywords": [
+    "whats new",
+    "weekly",
+    "round-up",
+    "fire and rehire",
+    "employment rights",
+    "regional gva",
+    "deflator",
+    "settlement",
+    "fiscal devolution",
+    "connect to work",
+    "restart",
+    "youth hubs",
+    "apprenticeships",
+    "life expectancy",
+    "gdp",
+    "ai",
+    "census 2031",
+    "labour force survey",
+    "north east fund",
+    "household energy payment",
+    "reorganisation",
+    "places for growth",
+    "cyber",
+    "investment",
+    "sporting events",
+    "visitor levy",
+    "pay settlements",
+    "nemsa",
+    "bills"
    ]
   },
   {
@@ -1851,5 +1897,5 @@
    "featured": false
   }
  ],
- "updated_at": "2026-12-09T12:00:00+00:00"
+ "updated_at": "2026-12-14T15:00:00+00:00"
 }
