@@ -158,6 +158,19 @@ A reference-lookup product, not an analytical one: it re-presents published NOMI
 | M6 | **Market rent from the unit's own rateable value**, entered by the officer from the free VOA per-property service, not from the bulk rating list. | The bulk list has a restricted licence. Rateable value is the open market rent at 1 April 2024; it is uprated with the GDP deflator, not a rent index. |
 | M7 | **One coloured headline figure (version 0.3).** The £ of social value back per £1 of net public cost shows in green (£2 or more), amber (£1 to £2) or red (under £1), following the MHCLG value for money bands (3.55) without their names; a net saving shows green. A key beside it names the bands so meaning is not carried by colour alone. | Requested by the commissioner on 27 November 2026 to make the result obvious. The 13 core inputs were chosen by a one-at-a-time test on the worked example and by what the jobs and output indicators need; listed status and rates relief move the figure but stay optional with defaults, to keep keying short. The colour is judged on the figure shown, rounded to the penny. Calculations unchanged from version 0.2, and the web calculator matched the reference engine on all eleven cases after the change. |
 
+### Productivity model and economic forecasts (added 17 December 2026)
+
+Both are run on the data held at the 1 December 2026 freeze of the December 2026 Local Economic Assessment, and both pages and technical notes are generated from those runs.
+
+| # | Assumption / judgement | Basis and risk |
+|---|---|---|
+| R1 | **Associations, not causes.** The productivity model compares 290 English councils (GVA per hour, 2024) on seven characteristics fixed before any result was seen, with industry mix added in a second model. | Every page carries a "read this first" warning. The within-council panel (2019 to 2024) is shown beside every between-council result, and most effects shrink there. |
+| R2 | **Spatial standard errors** (Conley, 50 km) in the between-council models, because neighbouring councils share labour markets. | Moran's I on the residuals is reported; the checks at 100 km and 200 km are in the technical note. The within-council panel uses standard errors clustered by council. |
+| R3 | **Survey characteristics carry sampling error**, which pulls their coefficients towards zero. Long-term sickness is from Census 2021, during the pandemic, and enters between councils only. | Stated in the technical note's limitations. |
+| F1 | **Forecasts model the gap to England**, which follows the average of the OBR's October 2026 forecast and the median independent forecast in HM Treasury's Forecasts for the UK economy, November 2026 (its independent average for the medium term, where no median is published), where both publish one; pay and the employment rate follow the OBR alone, and the claimant rate follows the OBR's quarterly unemployment path. England is assumed to grow as the UK does. | The national path check prints Gateshead's last forecast year under each path alone. |
+| F2 | **A simple rule ships wherever the model did not beat it** in the replay of history against the national forecasts published at the time. | The method comparison tab shows which ships and why. |
+| F3 | **Bands come from past misses** at each step ahead (50%, 80% and 95%), widened only, never narrowed, if the 80% band held less than 70% of the time in the replay. | The number of misses behind each band is printed, because few misses make the band itself uncertain. |
+
 ## 4. Verification and validation record
 
 **Verification (built right):**
@@ -281,6 +294,22 @@ in Excel. The assumptions register and the build were each reviewed by a separat
 session, which reproduced the worked example by hand; its findings (two register blockers, one build blocker on
 blank inputs, and method fixes to the let-anyway netting and council-owned rates) were corrected before
 publication. N. Adams is the named assurer; independent assurance by a colleague is still recommended before
+high-stakes use.
+
+**Productivity model and economic forecasts (3 November to 17 December 2026).** Each model was built to a
+brief agreed with N. Adams on 3 November 2026. A robustness plan was written on 4 November before any check
+was run (R1 to R7 for the model, F1 to F4 for the forecasts), and a separate structured AI-assisted review of
+both methods followed on 10 November, which found both sound with conditions; every finding was fixed. N. Adams
+ran the model end to end in his own terminal on 23 November. Each build runs a worked example that rebuilds
+the published numbers by hand from the fitted parameters and stops on any mismatch: the model's coefficients,
+Gateshead's expected value and range, and the forecasts' first year for every series, for Gateshead and the NEMSA area (the North East region for pay); England's line is the national path itself. The model's
+inputs are read from the same frozen figures as the Assessment, and a test proves the panel identical on that
+route and the original one. Rerunning on the freeze data moved no coefficient, interval or shipped method. The
+forecast robustness checks were rerun on the freeze run on 17 December 2026, and no band changed. Browser QA on
+17 December 2026 found and fixed a headline that stopped the model page from rendering on the freeze results
+(a within-council term present only in the industry mix model), and a file name shown in place of the
+Treasury publication's name on the forecast pages; every tab, filter and input was then exercised with zero
+script errors. N. Adams is the named assurer; independent assurance by a colleague is still recommended before
 high-stakes use.
 
 ## 5. Code of Practice for Statistics
