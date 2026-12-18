@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "rules_from": "2026-10-16",
  "about": "Every material error found in our work, who or what produced it, how it was found and what changed. Register rule P10. The page transparency/performance-log.html is generated from this file by build/transparency/build_performance_log.py. Never edit an entry after it is written except to close it.",
  "functions": {
@@ -1579,6 +1579,66 @@
    "type": "Process",
    "what": "An Amber dashboard row named no date, against the format rule that Amber names when something is required",
    "fix": "The row now names 31 January 2027, when Jobs Guarantee Phase One matching ends"
+  },
+  {
+   "id": "E-2026-129",
+   "found": "2026-12-18",
+   "product": "Monthly Economic Update, December 2026 (Bank of England amendment, 18 December)",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "UK mortgage rate and corporate bond yield rises from the Bank's minutes were described as the borrowing costs Gateshead households and local firms face, with no local measure behind it",
+   "fix": "The sentence now says these are UK figures, quotes the Bank's description of them and says there is no local measure"
+  },
+  {
+   "id": "E-2026-130",
+   "found": "2026-12-18",
+   "product": "Monthly Economic Update, December 2026 (Bank of England amendment, 18 December)",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The amendment said Bank Rate would stay at 4% until at least 4 February 2027, a forward claim the Bank does not make",
+   "fix": "Now says only that the next decision is due on 4 February 2027"
+  },
+  {
+   "id": "E-2026-131",
+   "found": "2026-12-18",
+   "product": "Monthly Economic Update, December 2026 (Bank of England amendment, 18 December)",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The paraphrase of the four members who voted for a rise left out their main stated reason, that policy was not restrictive enough, and the point on energy prices",
+   "fix": "The sentence now follows the minutes: policy not restrictive enough, energy prices still elevated, underlying disinflation stalled and activity resilient"
+  },
+  {
+   "id": "E-2026-132",
+   "found": "2026-12-18",
+   "product": "Monthly Economic Update, December 2026 (Bank of England amendment, 18 December)",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Completeness",
+   "what": "The Bank's note on the ONS earnings data issue was added as if it were a different problem from the HMRC payroll feed issue already described in the same item",
+   "fix": "The sentence now says it is the same ONS earnings data issue"
+  },
+  {
+   "id": "E-2026-133",
+   "found": "2026-12-18",
+   "product": "Monthly Economic Update, December 2026 (Bank of England amendment, 18 December)",
+   "stage": "Caught by checks",
+   "function": "Scanning",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Source or edition",
+   "what": "The Horizon Calendar item for the 4 February 2027 Bank decision still described the September hold at 3.75%, beside a log note saying the date had been confirmed",
+   "fix": "The item now describes the December hold at 4% and was re-verified on 18 December"
   }
  ]
 }

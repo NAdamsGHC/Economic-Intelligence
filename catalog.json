@@ -1,6 +1,6 @@
 {
  "site": "https://nadamsghc.github.io/Economic-Intelligence",
- "updated": "17 December 2026",
+ "updated": "18 December 2026",
  "schedule": {
   "updated": "14 December 2026",
   "months": [
@@ -1224,8 +1224,8 @@
    "title": "Monthly Economic Update, December 2026",
    "path": "briefs/economic-update-2026-12.html",
    "topic": "Employment and labour market",
-   "description": "Data to November 2026, built on the labour market release of 15 December and the inflation figures of 16 December. Gateshead's claimant count for November 2026 is 4,955, which is 3.9% of residents aged 16-64, up 210 on the year in the first estimate. October was revised down by 145 to 4,890, the fourth month running with a revision of more than 100, but revised months now show an upward turn, from a fall of 135 on the year in July to a rise of 60 in October. On revised figures 18-24 is still the only one of the three broad age bands rising, up 65 to 1,035, and the Jobs Guarantee's national rollout went live on 23 November. Gateshead's payrolled employees for November 2026 is 85,869, down 529 (0.61%) on the year, a faster fall than the North East and the United Kingdom. Gateshead's GVA per hour worked for 2024 is £35.91, an index of 75.34 against the UK, down from 75.84, with every year revised to new ONS hours and jobs totals. CPI inflation is unchanged at 3.6% and real regular pay little changed on a year earlier. The Bank of England decision of 17 December follows in an amendment. With the key figures infographic and a what-to-watch list.",
-   "sources": "ONS claimant count by sex and age via NOMIS (NM_162_1), not seasonally adjusted, November 2026, released 15 December 2026; ONS PAYE Real Time Information, seasonally adjusted, released 15 December 2026; ONS subregional productivity, November 2026 release, published 24 November 2026; ONS labour market overview, December 2026; ONS consumer price inflation, November 2026; DWP Jobs Guarantee, updated 23 November 2026. All figures as published, pulled 17 December 2026. Revisions, like-for-like comparisons, ranks, shares and pay gaps are author's calculations from the published series.",
+   "description": "Data to November 2026, built on the labour market release of 15 December and the inflation figures of 16 December. Gateshead's claimant count for November 2026 is 4,955, which is 3.9% of residents aged 16-64, up 210 on the year in the first estimate. October was revised down by 145 to 4,890, the fourth month running with a revision of more than 100, but revised months now show an upward turn, from a fall of 135 on the year in July to a rise of 60 in October. On revised figures 18-24 is still the only one of the three broad age bands rising, up 65 to 1,035, and the Jobs Guarantee's national rollout went live on 23 November. Gateshead's payrolled employees for November 2026 is 85,869, down 529 (0.61%) on the year, a faster fall than the North East and the United Kingdom. Gateshead's GVA per hour worked for 2024 is £35.91, an index of 75.34 against the UK, down from 75.84, with every year revised to new ONS hours and jobs totals. CPI inflation is unchanged at 3.6% and real regular pay little changed on a year earlier. Amended on 18 December with the Bank of England decision of 17 December, which held Bank Rate at 4% on a vote of 5-4, with four members voting to raise it to 4.25%. With the key figures infographic and a what-to-watch list.",
+   "sources": "ONS claimant count by sex and age via NOMIS (NM_162_1), not seasonally adjusted, November 2026, released 15 December 2026; ONS PAYE Real Time Information, seasonally adjusted, released 15 December 2026; ONS subregional productivity, November 2026 release, published 24 November 2026; ONS labour market overview, December 2026; ONS consumer price inflation, November 2026; DWP Jobs Guarantee, updated 23 November 2026; Bank of England Monetary Policy Summary and minutes, December 2026, published 17 December 2026. All figures as published, pulled 17 December 2026, and the Bank decision on 18 December 2026. Revisions, like-for-like comparisons, ranks, shares and pay gaps are author's calculations from the published series.",
    "series": "economic-update",
    "date": "2026-12-17",
    "keywords": [
@@ -1245,6 +1245,7 @@
     "inflation",
     "real pay",
     "vacancies",
+    "bank rate",
     "key figures"
    ]
   },

@@ -1,6 +1,6 @@
 {
   "title": "Horizon Calendar",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "window": {
     "from": "2026-09-28",
     "ons_to": "2027-06-18"
@@ -1334,13 +1334,13 @@
       "title": "Bank of England interest rate decision",
       "category": "monetary",
       "rag": "a",
-      "status": "confirmed",
-      "why": "First decision since Bank Rate rose to 4% in November. Another move would change the rate assumption in our forecasts and cost-of-living work, and the cost of borrowing for local firms.",
+      "status": "published",
+      "why": "Bank Rate held at 4% on a vote of 5-4, with four members voting for 4.25%. The Bank now expects CPI inflation to rise to around 4% by the middle of 2027, a lower peak than in November, and says a further increase as soon as February is possible.",
       "source": {
-        "name": "Bank of England, Monetary Policy Summary and minutes, November 2026 (next due 17 December 2026)",
-        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
+        "name": "Bank of England, Monetary Policy Summary and minutes, December 2026, 17 December 2026",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
       },
-      "verified": "2026-12-14"
+      "verified": "2026-12-18"
     },
     {
       "id": "consult-ofqual-v-level-recognition",
@@ -3619,12 +3619,12 @@
       "category": "monetary",
       "rag": "a",
       "status": "confirmed",
-      "why": "Rates were held at 3.75% in September with three members voting to raise. A move changes the rate assumption in our forecasts and cost-of-living work.",
+      "why": "Bank Rate was held at 4% on 16 December on a vote of 5-4, with four members voting for 4.25%, and the Bank said a further increase as soon as February is possible. A move changes the rate assumption in our forecasts and cost-of-living work.",
       "source": {
         "name": "Bank of England, upcoming MPC dates",
         "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
       },
-      "verified": "2026-12-17"
+      "verified": "2026-12-18"
     },
     {
       "id": "consult-edtech-ai-certification",
@@ -6995,6 +6995,17 @@
       "added": [],
       "changed": [
         "ons-businessregisterandemploymentsurveybresprovisionalresults2025revisedresults2024"
+      ],
+      "removed": []
+    },
+    {
+      "date": "2026-12-18",
+      "run": "economic-update-2026-12-boe-amendment",
+      "note": "Bank of England decision of 17 December 2026 marked published, read at source (Monetary Policy Summary and minutes, December 2026) and added to the December 2026 Monthly Economic Update. The next decision, 4 February 2027, was confirmed on the same page.",
+      "added": [],
+      "changed": [
+        "mpc-2026-12-17",
+        "mpc-2027-02-04"
       ],
       "removed": []
     }
