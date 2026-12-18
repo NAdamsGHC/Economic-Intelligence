@@ -309,7 +309,11 @@ forecast robustness checks were rerun on the freeze run on 17 December 2026, and
 17 December 2026 found and fixed a headline that stopped the model page from rendering on the freeze results
 (a within-council term present only in the industry mix model), and a file name shown in place of the
 Treasury publication's name on the forecast pages; every tab, filter and input was then exercised with zero
-script errors. N. Adams is the named assurer; independent assurance by a colleague is still recommended before
+script errors. On 18 December 2026 the model page gained charts of each measure against productivity and of
+every council's actual output against its prediction, rebuilt from the published run and checked to reproduce its
+fitted values; headlines now state the largest effect each null result allows and split Gateshead's gap as shares
+of the gap. The code is available on request as a pack holding the code and the freeze inputs; on 18 December
+2026 it reran both models from its own contents and reproduced all 11 result files of the freeze runs exactly. N. Adams is the named assurer; independent assurance by a colleague is still recommended before
 high-stakes use.
 
 ## 5. Code of Practice for Statistics
