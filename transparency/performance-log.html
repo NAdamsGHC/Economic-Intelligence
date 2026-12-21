@@ -64,7 +64,7 @@
 <main class="tp-wrap">
 <p class="tp-kicker">Transparency</p>
 <h1>Performance Log</h1>
-<p class="tp-byline">Last updated 18 December 2026</p>
+<p class="tp-byline">Last updated 21 December 2026</p>
 <p class="tp-lede">Every material error found in our work, how it was found and what changed as a result. Errors caught before publication sit alongside those that reached a published product, because our checks are only worth something if we can show what they catch.</p>
 
 <h2>How the Log Works</h2>
@@ -82,18 +82,106 @@
 <div class="tp-scroll"><table class="tp-table"><thead><tr><th>Function</th><th>Since</th><th>Reason</th><th>Status</th></tr></thead><tbody><tr><td>Production</td><td>24 October 2026</td><td>Repeat entries of the same kind within 90 days: Code or reference (E-2026-21, 22), Unsupported claim (E-2026-19, 23, 26, 27, 28, 32, 34, 36), Completeness (E-2026-20, 30, 31, 35), Source or edition (E-2026-24, 37). The threshold was first met on 24 October 2026 and recorded late, on 30 October 2026</td><td>Active</td></tr></tbody></table></div>
 <h2>Summary</h2>
 <div class="tp-tiles">
-<div><b>133</b><span>errors logged</span></div>
-<div><b>12</b><span>reached a published product</span></div>
+<div><b>141</b><span>errors logged</span></div>
+<div><b>13</b><span>reached a published product</span></div>
 <div><b>21</b><span>reached the site owner and stopped there</span></div>
-<div><b>100</b><span>caught by our own checks first</span></div>
+<div><b>107</b><span>caught by our own checks first</span></div>
 <div><b>5</b><span>still open</span></div>
 </div>
 
 <h3>Errors by Function</h3>
-<div class="tp-scroll"><table class="tp-table"><thead><tr><th>Function</th><th>What it does</th><th>Published</th><th>Draft</th><th>Caught by checks</th></tr></thead><tbody><tr><td>Manager</td><td>Plans the work, routes it and holds the rules</td><td>0</td><td>2</td><td>0</td></tr><tr><td>Data and analysis</td><td>Pulls official data, benchmarks, models and forecasts</td><td>3</td><td>2</td><td>5</td></tr><tr><td>Scanning</td><td>Sweeps data releases, policy changes and forward dates</td><td>3</td><td>0</td><td>4</td></tr><tr><td>Policy</td><td>Interprets policy and writes the policy products</td><td>2</td><td>2</td><td>1</td></tr><tr><td>Production</td><td>Drafts documents, dashboards and slides</td><td>4</td><td>14</td><td>90</td></tr><tr><td>Not recorded</td><td>The record at the time did not say which function produced it</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></div>
+<div class="tp-scroll"><table class="tp-table"><thead><tr><th>Function</th><th>What it does</th><th>Published</th><th>Draft</th><th>Caught by checks</th></tr></thead><tbody><tr><td>Manager</td><td>Plans the work, routes it and holds the rules</td><td>0</td><td>2</td><td>0</td></tr><tr><td>Data and analysis</td><td>Pulls official data, benchmarks, models and forecasts</td><td>3</td><td>2</td><td>5</td></tr><tr><td>Scanning</td><td>Sweeps data releases, policy changes and forward dates</td><td>4</td><td>0</td><td>6</td></tr><tr><td>Policy</td><td>Interprets policy and writes the policy products</td><td>2</td><td>2</td><td>1</td></tr><tr><td>Production</td><td>Drafts documents, dashboards and slides</td><td>4</td><td>14</td><td>95</td></tr><tr><td>Not recorded</td><td>The record at the time did not say which function produced it</td><td>0</td><td>1</td><td>0</td></tr></tbody></table></div>
 
 <h2>Entries</h2>
 <p>Newest first. Entries found before 16 October 2026 were reconstructed from our working records when the log started, so they are as complete as those records allow. Probation counts errors from 16 October 2026 onward.</p>
+<article class="tp-entry caught" id="E-2026-141">
+<div class="meta"><b>E-2026-141</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>A No.10 machinery-of-government change, a new Minister for the Office for the Prime Minister and Cabinet taking over Cabinet Office functions, was read as an appointment with no local read</dd>
+<dt>Kind</dt><dd>Completeness</dd>
+<dt>Function</dt><dd>Scanning</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>Given its own paragraph and why in the centre item</dd>
+</dl>
+</article>
+<article class="tp-entry caught" id="E-2026-140">
+<div class="meta"><b>E-2026-140</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>The bills sweep labelled a bill at the Royal Assent stage as an Act without checking the API flag, repeating a finding of 14 December</dd>
+<dt>Kind</dt><dd>Code or reference</dd>
+<dt>Function</dt><dd>Scanning</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>sweep_bills.py now checks isAct, and the cyber security bill shows as awaiting Royal Assent</dd>
+</dl>
+</article>
+<article class="tp-entry caught" id="E-2026-139">
+<div class="meta"><b>E-2026-139</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>The reconciliation paragraph hard-coded 552 entries against 570 in the log</dd>
+<dt>Kind</dt><dd>Code or reference</dd>
+<dt>Function</dt><dd>Production</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>Corrected to 570</dd>
+</dl>
+</article>
+<article class="tp-entry caught" id="E-2026-138">
+<div class="meta"><b>E-2026-138</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>Business confidence was called weak and energy the main worry, against both surveys quoted in the same item</dd>
+<dt>Kind</dt><dd>Unsupported claim</dd>
+<dt>Function</dt><dd>Production</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>Why rewritten to what the surveys show</dd>
+</dl>
+</article>
+<article class="tp-entry caught" id="E-2026-137">
+<div class="meta"><b>E-2026-137</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>The North East forest in Hope for Britain was called the third new forest, which the plan does not say, in the item and on the Horizon Calendar</dd>
+<dt>Kind</dt><dd>Unsupported claim</dd>
+<dt>Function</dt><dd>Production</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>Item and calendar item reworded to what page 106 says</dd>
+</dl>
+</article>
+<article class="tp-entry caught" id="E-2026-136">
+<div class="meta"><b>E-2026-136</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>The call for evidence on swapping capital grants for retained business rates was reported as opening the equalisation question, when it covers capital funding only</dd>
+<dt>Kind</dt><dd>Unsupported claim</dd>
+<dt>Function</dt><dd>Production</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>Item and week paragraph now say it covers capital grants and that revenue equalisation is still not consulted on</dd>
+</dl>
+</article>
+<article class="tp-entry caught" id="E-2026-135">
+<div class="meta"><b>E-2026-135</b><span>Found 21 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, 21 December 2026</h3>
+<dl>
+<dt>What</dt><dd>Coming Up gave the employment status consultation a 14 January close, against 8 January everywhere else in the edition</dd>
+<dt>Kind</dt><dd>Data handling</dd>
+<dt>Function</dt><dd>Production</dd>
+<dt>Found by</dt><dd>Verification</dd>
+<dt>What changed</dt><dd>Row corrected to the settlement consultation alone</dd>
+</dl>
+</article>
+<article class="tp-entry pub" id="E-2026-134">
+<div class="meta"><b>E-2026-134</b><span>Found 21 December 2026</span><span class="tp-tag pub">Published</span><span class="tp-tag closed">Closed</span></div>
+<h3>What's New, editions from September to 14 December 2026</h3>
+<dl>
+<dt>What</dt><dd>The departmental log queried No.10 under an organisation name gov.uk no longer uses, which returned no rows and no error, so No.10 publications (149 since 1 September) reached the editions only when the policy sweep found them</dd>
+<dt>Kind</dt><dd>Completeness</dd>
+<dt>Function</dt><dd>Scanning</dd>
+<dt>Found by</dt><dd>The next edition's sweep</dd>
+<dt>What changed</dt><dd>The log script now queries the current name as well, the slug table in the schedule says so, and the 21 December 2026 edition lists every No.10 entry in its window</dd>
+</dl>
+</article>
 <article class="tp-entry caught" id="E-2026-133">
 <div class="meta"><b>E-2026-133</b><span>Found 18 December 2026</span><span class="tp-tag caught">Caught by checks</span><span class="tp-tag closed">Closed</span></div>
 <h3>Monthly Economic Update, December 2026 (Bank of England amendment, 18 December)</h3>

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "rules_from": "2026-10-16",
  "about": "Every material error found in our work, who or what produced it, how it was found and what changed. Register rule P10. The page transparency/performance-log.html is generated from this file by build/transparency/build_performance_log.py. Never edit an entry after it is written except to close it.",
  "functions": {
@@ -1639,6 +1639,102 @@
    "type": "Source or edition",
    "what": "The Horizon Calendar item for the 4 February 2027 Bank decision still described the September hold at 3.75%, beside a log note saying the date had been confirmed",
    "fix": "The item now describes the December hold at 4% and was re-verified on 18 December"
+  },
+  {
+   "id": "E-2026-134",
+   "found": "2026-12-21",
+   "product": "What's New, editions from September to 14 December 2026",
+   "stage": "Published",
+   "function": "Scanning",
+   "found_by": "The next edition's sweep",
+   "status": "Closed",
+   "type": "Completeness",
+   "what": "The departmental log queried No.10 under an organisation name gov.uk no longer uses, which returned no rows and no error, so No.10 publications (149 since 1 September) reached the editions only when the policy sweep found them",
+   "fix": "The log script now queries the current name as well, the slug table in the schedule says so, and the 21 December 2026 edition lists every No.10 entry in its window"
+  },
+  {
+   "id": "E-2026-135",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Data handling",
+   "what": "Coming Up gave the employment status consultation a 14 January close, against 8 January everywhere else in the edition",
+   "fix": "Row corrected to the settlement consultation alone"
+  },
+  {
+   "id": "E-2026-136",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The call for evidence on swapping capital grants for retained business rates was reported as opening the equalisation question, when it covers capital funding only",
+   "fix": "Item and week paragraph now say it covers capital grants and that revenue equalisation is still not consulted on"
+  },
+  {
+   "id": "E-2026-137",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The North East forest in Hope for Britain was called the third new forest, which the plan does not say, in the item and on the Horizon Calendar",
+   "fix": "Item and calendar item reworded to what page 106 says"
+  },
+  {
+   "id": "E-2026-138",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "Business confidence was called weak and energy the main worry, against both surveys quoted in the same item",
+   "fix": "Why rewritten to what the surveys show"
+  },
+  {
+   "id": "E-2026-139",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Code or reference",
+   "what": "The reconciliation paragraph hard-coded 552 entries against 570 in the log",
+   "fix": "Corrected to 570"
+  },
+  {
+   "id": "E-2026-140",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Scanning",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Code or reference",
+   "what": "The bills sweep labelled a bill at the Royal Assent stage as an Act without checking the API flag, repeating a finding of 14 December",
+   "fix": "sweep_bills.py now checks isAct, and the cyber security bill shows as awaiting Royal Assent"
+  },
+  {
+   "id": "E-2026-141",
+   "found": "2026-12-21",
+   "product": "What's New, 21 December 2026",
+   "stage": "Caught by checks",
+   "function": "Scanning",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Completeness",
+   "what": "A No.10 machinery-of-government change, a new Minister for the Office for the Prime Minister and Cabinet taking over Cabinet Office functions, was read as an appointment with no local read",
+   "fix": "Given its own paragraph and why in the centre item"
   }
  ]
 }

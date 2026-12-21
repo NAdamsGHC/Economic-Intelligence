@@ -1,8 +1,8 @@
 {
  "site": "https://nadamsghc.github.io/Economic-Intelligence",
- "updated": "18 December 2026",
+ "updated": "21 December 2026",
  "schedule": {
-  "updated": "14 December 2026",
+  "updated": "21 December 2026",
   "months": [
    {
     "id": "2026-07",
@@ -186,6 +186,11 @@
       },
       {
        "label": "Mon 21",
+       "status": "released",
+       "href": "briefs/whats-new-2026-12-21.html"
+      },
+      {
+       "label": "Mon 28",
        "status": "next"
       },
       {
@@ -753,6 +758,49 @@
     "social value",
     "departmental log",
     "rag"
+   ]
+  },
+  {
+   "id": "whats-new-2026-12-21",
+   "title": "What's New, 21 December 2026",
+   "path": "briefs/whats-new-2026-12-21.html",
+   "topic": "What's New",
+   "description": "The weekly edition covering 14 to 21 December. The provisional settlement puts Gateshead's Core Spending Power at £310.5m for 2027-28, up around 1.7% against 4.6% for England. Mayors get a share of business rates from April 2027. Hope for Britain, the ten-year plan, assigns part of income tax to places, devolves employment support, promises a North East AI manufacturing cluster and names Gateshead in a new national forest. A fault in the business register delays BRES 2025, the unfair dismissal qualifying period falls to six months on 1 January, and the High Street Rental Auctions Fund opens. The complete departmental log carries 503 rows, folded away rather than cut.",
+   "sources": "MHCLG, provisional Local Government Finance Settlement 2027-28, Core Spending Power table and strategic authority funding note; Prime Minister's Office, Hope for Britain (CP 1734); ONS and HMRC, IDBR statement; ONS, labour market, consumer prices, private rents, business insights, retail sales and the regional GVA correction; NOMIS claimant count; Bank of England; BIST, Make Work Pay timeline and consultations, National Survey of Businesses; DWP, Connect to Work and Jobs and Careers Service research; Skills England, Occupations in demand 2026; Cabinet Office procurement guidance; UK Parliament Bills API; legislation.gov.uk; gov.uk departmental feeds and the watched advisory bodies. All figures quoted as published, pulled 21 December 2026.",
+   "series": "whats-new",
+   "date": "2026-12-21",
+   "keywords": [
+    "whats new",
+    "weekly",
+    "round-up",
+    "settlement",
+    "core spending power",
+    "council tax",
+    "business rates",
+    "fiscal devolution",
+    "hope for britain",
+    "ten-year plan",
+    "devolution",
+    "income tax",
+    "employment support",
+    "youth opportunity service",
+    "neet",
+    "ai cluster",
+    "national forest",
+    "council housing",
+    "buses",
+    "idbr",
+    "bres",
+    "unfair dismissal",
+    "employment rights",
+    "high street rental auctions",
+    "claimant count",
+    "inflation",
+    "bank rate",
+    "occupations in demand",
+    "procurement",
+    "nemsa",
+    "bills"
    ]
   },
   {
@@ -1982,5 +2030,5 @@
    "featured": false
   }
  ],
- "updated_at": "2026-12-17T09:00:00+00:00"
+ "updated_at": "2026-12-21T15:00:00+00:00"
 }

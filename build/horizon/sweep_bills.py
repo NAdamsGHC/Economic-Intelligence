@@ -169,7 +169,9 @@ def stage_text(b):
     if not cs:
         return "No stage recorded"
     if cs["description"] == "Royal Assent":
-        return "Royal Assent (Act)"
+        # Only an Act once the API says so (S14 of 14 December and A13 of 21 December 2026):
+        # a bill listed for Royal Assent is not yet an Act.
+        return "Royal Assent (Act)" if b.get("isAct") else "Awaiting Royal Assent"
     return sl(cs)
 
 
