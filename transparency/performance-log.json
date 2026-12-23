@@ -1831,6 +1831,30 @@
    "type": "Unsupported claim",
    "what": "The published note says each past forecast was tested using only what was known in that year. Gateshead's own past figures were today's revised ones",
    "fix": "Corrected in the copy that goes with the annex. The published page still needs correcting"
+  },
+  {
+   "id": "E-2026-150",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Completeness",
+   "what": "A scenario the report quotes (a true employment rate of 72%) was cut from the annex, on the mistaken reading that the report did not use it",
+   "fix": "Put back in one sentence"
+  },
+  {
+   "id": "E-2026-151",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Code or reference",
+   "what": "A rebuild put internal method codes back into the forecast companion note in place of plain names",
+   "fix": "Plain names restored and the note searched for leftovers"
   }
  ]
 }
