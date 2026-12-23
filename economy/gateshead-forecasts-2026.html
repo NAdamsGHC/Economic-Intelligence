@@ -420,7 +420,8 @@ el("csv").onclick = () => {
 (function(){
   const order = ["model", "naive_1", "naive_2"];
   el("methodIntro").innerHTML = `<h3>How Each Forecast Was Chosen</h3>
-    <p>Each series has three candidate forecasts. Our model forecasts Gateshead's gap to England and adds it to England's national path. The two simple rules are the last published value carried forward, and the latest gap to England held constant. Before anything was published we replayed history: from every past year with enough data behind it, each method forecast the following years using only what was known at the time, including the national forecasts published then.</p>
+    <p>Each series has three candidate forecasts. Our model forecasts Gateshead's gap to England and adds it to England's national path. The two simple rules are the last published value carried forward, and the latest gap to England held constant. Before anything was published we replayed history: from every past year with enough data behind it, each method forecast the following years using only the years up to that point, on today's published figures, with the national forecasts published at the time where an archive holds them.</p>
+    <p><b>Correction, 23 December 2026.</b> This page said each method was tested using only what was known at the time. Where national forecasts were used, they were those published at the time, but Gateshead's and England's past figures were today's revised ones. No forecast or test result has changed.</p>
     <p>The model ships only where its average error is lower than both simple rules. Otherwise the better rule ships. ${D.series.filter(s => s.method !== "model").length} of ${D.series.length} series ship a simple rule.</p>`;
   const rows = D.series.map(s => {
     const b = D.backtest.filter(x => x.series === s.key && x.area === "Gateshead");

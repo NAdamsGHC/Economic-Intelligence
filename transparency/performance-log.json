@@ -1855,6 +1855,18 @@
    "type": "Code or reference",
    "what": "A rebuild put internal method codes back into the forecast companion note in place of plain names",
    "fix": "Plain names restored and the note searched for leftovers"
+  },
+  {
+   "id": "E-2026-152",
+   "found": "2026-12-23",
+   "product": "Gateshead Economic Forecasts, December 2026",
+   "stage": "Published",
+   "function": "Production",
+   "found_by": "Search for the same wording after E-2026-149",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The forecast page made the same claim as its technical note, that past forecasts were tested using only what was known at the time",
+   "fix": "Corrected on 23 December 2026, with a dated correction on the page"
   }
  ]
 }
