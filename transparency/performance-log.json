@@ -1867,6 +1867,90 @@
    "type": "Unsupported claim",
    "what": "The forecast page made the same claim as its technical note, that past forecasts were tested using only what was known at the time",
    "fix": "Corrected on 23 December 2026, with a dated correction on the page"
+  },
+  {
+   "id": "E-2026-153",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The real pay method was given as each year's average prices, when April 2026 pay uses the 2025 average",
+   "fix": "Method stated, with the result on April prices beside it"
+  },
+  {
+   "id": "E-2026-154",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The effect of treating two survey estimates as independent was described wrongly for products",
+   "fix": "Reworded, and the method for a share of jobs added"
+  },
+  {
+   "id": "E-2026-155",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "The annex said every regression test used one kind of standard error, when some checks use others",
+   "fix": "Each kind now stated"
+  },
+  {
+   "id": "E-2026-156",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Completeness",
+   "what": "The panel result did not say that only five characteristics could be tested over time",
+   "fix": "The five, and the three not tested, are now named"
+  },
+  {
+   "id": "E-2026-157",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Completeness",
+   "what": "Two exceptions to the data cut off were listed, when a few more figures were collected after it",
+   "fix": "All now listed"
+  },
+  {
+   "id": "E-2026-158",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Source or edition",
+   "what": "The references gave the 2020 Magenta Book and the wrong publisher for the AQuA Book",
+   "fix": "Current edition and publisher cited"
+  },
+  {
+   "id": "E-2026-159",
+   "found": "2026-12-23",
+   "product": "Technical annex to the December 2026 LEA, draft of 23 December 2026",
+   "stage": "Draft",
+   "function": "Production",
+   "found_by": "Verification",
+   "status": "Closed",
+   "type": "Unsupported claim",
+   "what": "A sentence added in the final fixes said the rise in real pay since 2019 is not statistically established on either price basis. It is on one, narrowly",
+   "fix": "Corrected before the file was finished"
   }
  ]
 }
