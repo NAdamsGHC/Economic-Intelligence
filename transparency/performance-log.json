@@ -1827,10 +1827,10 @@
    "stage": "Published",
    "function": "Production",
    "found_by": "Verification",
-   "status": "Open",
+   "status": "Closed",
    "type": "Unsupported claim",
    "what": "The published note says each past forecast was tested using only what was known in that year. Gateshead's own past figures were today's revised ones",
-   "fix": "Corrected in the copy that goes with the annex. The published page still needs correcting"
+   "fix": "Corrected on the published note on 23 December 2026, with a dated correction on the page, and in the copy that goes with the technical annex"
   },
   {
    "id": "E-2026-150",
